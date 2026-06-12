@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Revenue
+SO-100001,2023-03-07,Standing Desk,Office Furniture,Asia,2,42261.07,84522.14
+SO-100002,2024-07-18,Ergonomic Chair,Office Furniture,Asia,5,23991.06,119955.3
+SO-100003,2024-04-22,Portable Monitor,Displays,Europe,8,7214.22,57713.76
+SO-100004,2023-11-17,Standing Desk,Office Furniture,South America,2,41502.22,83004.44
+SO-100005,2023-11-13,4K Monitor,Displays,Europe,3,28855.0,86565.0
+SO-100006,2024-09-18,Ergonomic Chair,Office Furniture,Asia,6,24036.02,144216.12
+SO-100007,2023-03-04,USB-C Hub,Accessories,Europe,5,1454.7,7273.5
+SO-100008,2024-05-24,Standing Desk,Office Furniture,North America,6,42507.89,255047.34
+SO-100009,2023-05-28,Portable Monitor,Displays,Asia,5,7313.14,36565.7
+SO-100010,2023-03-10,Ergonomic Chair,Office Furniture,North America,6,24376.8,146260.8
+SO-100011,2024-01-20,HD Monitor,Displays,South America,5,16335.33,81676.65
+SO-100012,2024-12-13,Desk Lamp,Office Furniture,Asia,1,1793.66,1793.66
+SO-100013,2024-06-21,Wireless Mouse,Accessories,Europe,7,241.66,1691.62
+SO-100014,2024-07-09,Mechanical Keyboard,Accessories,Europe,4,912.53,3650.12
+SO-100015,2024-06-07,4K Monitor,Displays,Asia,1,29936.63,29936.63
+SO-100016,2024-07-27,Ergonomic Chair,Office Furniture,Europe,4,24268.66,97074.64
+SO-100017,2024-01-10,Desk Lamp,Office Furniture,Europe,4,1793.02,7172.08
+SO-100018,2023-04-04,HD Monitor,Displays,Europe,1,16354.27,16354.27
+SO-100019,2024-09-05,Portable Monitor,Displays,Europe,8,7256.8,58054.4
+SO-100020,2023-11-25,4K Monitor,Displays,South America,2,29175.3,58350.6
+SO-100021,2024-01-01,Standing Desk,Office Furniture,North America,3,41899.86,125699.58
+SO-100022,2023-09-28,Portable Monitor,Displays,South America,4,7191.74,28766.96
+SO-100023,2023-05-14,HD Monitor,Displays,Europe,7,16762.83,117339.81
+SO-100024,2024-11-07,Standing Desk,Office Furniture,Asia,6,41851.03,251106.18
+SO-100025,2024-07-24,Mechanical Keyboard,Accessories,North America,7,868.29,6078.03
+SO-100026,2024-04-15,Standing Desk,Office Furniture,Europe,2,42211.87,84423.74
+SO-100027,2023-10-21,Mechanical Keyboard,Accessories,South America,7,883.78,6186.46
+SO-100028,2024-08-23,USB-C Hub,Accessories,Europe,7,1450.62,10154.34
+SO-100029,2024-02-03,Desk Lamp,Office Furniture,North America,4,1798.44,7193.76
+SO-100030,2023-11-20,Ergonomic Chair,Office Furniture,Asia,5,23934.31,119671.55
+SO-100031,2023-11-25,Standing Desk,Office Furniture,North America,1,42331.94,42331.94
+SO-100032,2023-06-15,Ergonomic Chair,Office Furniture,Europe,7,23632.11,165424.77
+SO-100033,2023-03-09,Portable Monitor,Displays,Europe,8,7162.77,57302.16
+SO-100034,2024-02-09,Laptop Stand,Accessories,Asia,4,2114.36,8457.44
+SO-100035,2024-10-10,Wireless Mouse,Accessories,Asia,5,239.02,1195.1
+SO-100036,2023-02-16,Mechanical Keyboard,Accessories,Asia,4,875.68,3502.72
+SO-100037,2024-09-18,USB-C Hub,Accessories,South America,1,1459.69,1459.69
+SO-100038,2024-08-27,Wireless Mouse,Accessories,North America,5,243.2,1216.0
+SO-100039,2023-07-22,4K Monitor,Displays,Europe,6,29486.73,176920.38
+SO-100040,2024-04-06,Ergonomic Chair,Office Furniture,North America,8,23529.4,188235.2
+SO-100041,2023-05-01,Standing Desk,Office Furniture,North America,8,42296.51,338372.08
+SO-100042,2024-07-07,HD Monitor,Displays,North America,4,16226.12,64904.48
+SO-100043,2024-05-26,Desk Lamp,Office Furniture,Asia,8,1805.56,14444.48
+SO-100044,2023-09-16,Standing Desk,Office Furniture,South America,5,41627.27,208136.35
+SO-100045,2023-02-19,Desk Lamp,Office Furniture,South America,6,1779.12,10674.72
+SO-100046,2024-12-09,HD Monitor,Displays,Asia,5,16427.08,82135.4
+SO-100047,2023-11-22,Laptop Stand,Accessories,South America,8,2096.15,16769.2
+SO-100048,2024-10-13,Standing Desk,Office Furniture,North America,6,41729.43,250376.58
+SO-100049,2024-05-09,USB-C Hub,Accessories,South America,1,1458.54,1458.54
+SO-100050,2024-07-22,HD Monitor,Displays,South America,1,16426.4,16426.4
+SO-100051,2024-07-08,Wireless Mouse,Accessories,North America,4,242.86,971.44
+SO-100052,2023-05-23,Ergonomic Chair,Office Furniture,Europe,5,24067.48,120337.4
+SO-100053,2023-09-23,Portable Monitor,Displays,South America,6,7149.78,42898.68
+SO-100054,2023-12-07,Wireless Mouse,Accessories,Europe,4,238.42,953.68
+SO-100055,2023-12-30,USB-C Hub,Accessories,South America,5,1426.11,7130.55
+SO-100056,2023-02-01,4K Monitor,Displays,South America,8,29585.77,236686.16
+SO-100057,2024-02-03,4K Monitor,Displays,Europe,3,29395.4,88186.2
+SO-100058,2023-04-23,Desk Lamp,Office Furniture,North America,4,1757.3,7029.2
+SO-100059,2024-06-26,USB-C Hub,Accessories,Europe,5,1442.23,7211.15
+SO-100060,2024-05-13,Standing Desk,Office Furniture,North America,4,41621.57,166486.28
+SO-100061,2024-11-04,HD Monitor,Displays,Europe,8,16759.99,134079.92
+SO-100062,2024-06-27,Desk Lamp,Office Furniture,Asia,8,1769.35,14154.8
+SO-100063,2023-09-25,USB-C Hub,Accessories,Europe,5,1429.1,7145.5
+SO-100064,2024-12-07,Wireless Mouse,Accessories,North America,4,243.17,972.68
+SO-100065,2023-10-27,Wireless Mouse,Accessories,Europe,5,243.76,1218.8
+SO-100066,2023-08-26,Laptop Stand,Accessories,Asia,2,2084.36,4168.72
+SO-100067,2024-10-23,Standing Desk,Office Furniture,North America,4,41734.52,166938.08
+SO-100068,2023-09-28,Wireless Mouse,Accessories,North America,2,241.98,483.96
+SO-100069,2023-02-25,Laptop Stand,Accessories,South America,2,2051.13,4102.26
+SO-100070,2023-12-09,Mechanical Keyboard,Accessories,North America,1,873.44,873.44
+SO-100071,2024-08-03,Standing Desk,Office Furniture,Europe,5,41882.09,209410.45
+SO-100072,2023-05-19,Portable Monitor,Displays,North America,1,7311.59,7311.59
+SO-100073,2023-12-04,Ergonomic Chair,Office Furniture,North America,6,23895.42,143372.52
+SO-100074,2023-04-05,Ergonomic Chair,Office Furniture,Europe,4,24024.22,96096.88
+SO-100075,2024-05-16,Portable Monitor,Displays,Asia,3,7281.63,21844.89
+SO-100076,2023-12-14,Ergonomic Chair,Office Furniture,North America,7,24505.65,171539.55
+SO-100077,2023-08-30,Wireless Mouse,Accessories,North America,5,239.11,1195.55
+SO-100078,2023-06-15,Desk Lamp,Office Furniture,North America,6,1799.7,10798.2
+SO-100079,2024-02-17,Ergonomic Chair,Office Furniture,Asia,6,24437.29,146623.74
+SO-100080,2024-05-03,Ergonomic Chair,Office Furniture,South America,1,23634.67,23634.67
+SO-100081,2024-11-17,Laptop Stand,Accessories,North America,2,2121.58,4243.16
+SO-100082,2023-11-16,Desk Lamp,Office Furniture,Europe,5,1781.67,8908.35
+SO-100083,2023-04-28,Laptop Stand,Accessories,Europe,8,2102.15,16817.2
+SO-100084,2024-08-30,Wireless Mouse,Accessories,Europe,2,239.92,479.84
+SO-100085,2024-04-04,Standing Desk,Office Furniture,North America,1,41597.64,41597.64
+SO-100086,2024-05-26,USB-C Hub,Accessories,North America,8,1435.75,11486.0
+SO-100087,2023-03-12,Mechanical Keyboard,Accessories,Asia,8,892.46,7139.68
+SO-100088,2023-08-17,Portable Monitor,Displays,Europe,2,7271.68,14543.36
+SO-100089,2024-07-14,USB-C Hub,Accessories,Europe,4,1448.12,5792.48
+SO-100090,2024-08-30,Desk Lamp,Office Furniture,Europe,6,1801.26,10807.56
+SO-100091,2023-11-14,HD Monitor,Displays,South America,2,16594.24,33188.48
+SO-100092,2024-08-10,Wireless Mouse,Accessories,Asia,3,238.16,714.48
+SO-100093,2024-09-06,Standing Desk,Office Furniture,Europe,4,42310.67,169242.68
+SO-100094,2023-10-10,4K Monitor,Displays,North America,6,29741.71,178450.26
+SO-100095,2024-10-17,USB-C Hub,Accessories,South America,3,1487.75,4463.25
+SO-100096,2023-07-30,Portable Monitor,Displays,South America,4,7172.92,28691.68
+SO-100097,2023-06-24,4K Monitor,Displays,North America,3,29364.87,88094.61
+SO-100098,2024-05-13,Wireless Mouse,Accessories,South America,7,242.35,1696.45
+SO-100099,2024-04-09,Ergonomic Chair,Office Furniture,Asia,2,24196.59,48393.18
+SO-100100,2023-04-13,HD Monitor,Displays,North America,2,16411.71,32823.42
+SO-100101,2024-08-30,Portable Monitor,Displays,South America,2,7170.97,14341.94
+SO-100102,2023-05-26,Desk Lamp,Office Furniture,North America,8,1809.74,14477.92
+SO-100103,2024-08-10,Portable Monitor,Displays,North America,8,7140.41,57123.28
+SO-100104,2023-01-06,Portable Monitor,Displays,North America,5,7170.44,35852.2
+SO-100105,2024-08-04,USB-C Hub,Accessories,Europe,2,1451.3,2902.6
+SO-100106,2024-07-28,USB-C Hub,Accessories,Asia,7,1464.44,10251.08
+SO-100107,2024-07-23,HD Monitor,Displays,Europe,4,16400.24,65600.96
+SO-100108,2024-04-30,Desk Lamp,Office Furniture,North America,7,1766.84,12367.88
+SO-100109,2023-12-11,4K Monitor,Displays,North America,3,28934.6,86803.8
+SO-100110,2024-05-29,Laptop Stand,Accessories,South America,8,2073.55,16588.4
+SO-100111,2023-07-22,Ergonomic Chair,Office Furniture,South America,7,23684.84,165793.88
+SO-100112,2024-07-23,Desk Lamp,Office Furniture,South America,2,1797.22,3594.44
+SO-100113,2024-02-10,Standing Desk,Office Furniture,North America,6,41500.67,249004.02
+SO-100114,2023-12-02,USB-C Hub,Accessories,South America,3,1439.81,4319.43
+SO-100115,2024-01-05,Ergonomic Chair,Office Furniture,Asia,3,23814.22,71442.66
+SO-100116,2024-02-20,4K Monitor,Displays,Asia,3,29370.05,88110.15
+SO-100117,2023-01-28,HD Monitor,Displays,North America,6,16718.21,100309.26
+SO-100118,2023-04-13,Laptop Stand,Accessories,South America,3,2113.9,6341.7
+SO-100119,2023-06-29,Mechanical Keyboard,Accessories,Europe,6,890.14,5340.84
+SO-100120,2023-03-25,USB-C Hub,Accessories,North America,5,1443.32,7216.6
+SO-100121,2023-11-17,4K Monitor,Displays,North America,7,29372.2,205605.4
+SO-100122,2024-05-02,Desk Lamp,Office Furniture,Europe,8,1805.9,14447.2
+SO-100123,2024-04-22,Desk Lamp,Office Furniture,North America,1,1810.52,1810.52
+SO-100124,2023-12-10,Mechanical Keyboard,Accessories,Europe,8,881.92,7055.36
+SO-100125,2024-09-16,Portable Monitor,Displays,Europe,1,7202.63,7202.63
+SO-100126,2024-02-17,Wireless Mouse,Accessories,South America,5,235.61,1178.05
+SO-100127,2023-02-27,Portable Monitor,Displays,North America,3,7215.24,21645.72
+SO-100128,2024-07-12,Laptop Stand,Accessories,Asia,6,2116.01,12696.06
+SO-100129,2024-02-24,HD Monitor,Displays,South America,6,16453.79,98722.74
+SO-100130,2024-04-08,Ergonomic Chair,Office Furniture,South America,7,24435.97,171051.79
+SO-100131,2024-02-17,HD Monitor,Displays,South America,4,16354.6,65418.4
+SO-100132,2024-02-09,Desk Lamp,Office Furniture,North America,8,1803.91,14431.28
+SO-100133,2023-03-08,4K Monitor,Displays,South America,3,29489.43,88468.29
+SO-100134,2024-02-13,Standing Desk,Office Furniture,South America,2,41957.87,83915.74
+SO-100135,2024-08-03,Portable Monitor,Displays,Europe,4,7191.77,28767.08
+SO-100136,2023-08-10,USB-C Hub,Accessories,Europe,5,1451.55,7257.75
+SO-100137,2024-03-16,Ergonomic Chair,Office Furniture,Asia,6,24203.51,145221.06
+SO-100138,2023-01-23,HD Monitor,Displays,Europe,7,16727.33,117091.31
+SO-100139,2023-09-11,4K Monitor,Displays,Europe,2,29499.34,58998.68
+SO-100140,2023-11-15,Mechanical Keyboard,Accessories,South America,3,897.26,2691.78
+SO-100141,2024-12-18,Mechanical Keyboard,Accessories,South America,8,883.75,7070.0
+SO-100142,2023-06-06,4K Monitor,Displays,Europe,4,29725.96,118903.84
+SO-100143,2023-07-21,Mechanical Keyboard,Accessories,South America,2,883.22,1766.44
+SO-100144,2023-10-26,Standing Desk,Office Furniture,Europe,8,42458.08,339664.64
+SO-100145,2024-12-25,Desk Lamp,Office Furniture,South America,4,1839.79,7359.16
+SO-100146,2024-09-14,Ergonomic Chair,Office Furniture,Asia,8,23970.7,191765.6
+SO-100147,2023-01-26,Ergonomic Chair,Office Furniture,Europe,8,23473.79,187790.32
+SO-100148,2023-06-20,4K Monitor,Displays,North America,8,29338.32,234706.56
+SO-100149,2024-08-22,Wireless Mouse,Accessories,Asia,5,243.46,1217.3
+SO-100150,2023-02-12,Laptop Stand,Accessories,Europe,7,2111.61,14781.27
+SO-100151,2024-09-16,HD Monitor,Displays,North America,8,16541.07,132328.56
+SO-100152,2023-07-25,Standing Desk,Office Furniture,North America,3,42423.64,127270.92
+SO-100153,2024-10-31,USB-C Hub,Accessories,South America,1,1457.02,1457.02
+SO-100154,2023-08-03,HD Monitor,Displays,North America,3,16700.92,50102.76
+SO-100155,2023-11-14,Laptop Stand,Accessories,South America,6,2119.31,12715.86
+SO-100156,2024-04-28,Mechanical Keyboard,Accessories,South America,5,903.54,4517.7
+SO-100157,2023-04-03,Mechanical Keyboard,Accessories,North America,1,893.19,893.19
+SO-100158,2024-02-11,Laptop Stand,Accessories,Asia,5,2119.01,10595.05
+SO-100159,2024-01-04,Wireless Mouse,Accessories,Asia,2,239.76,479.52
+SO-100160,2024-07-26,Wireless Mouse,Accessories,Europe,5,239.05,1195.25
+SO-100161,2024-12-28,Laptop Stand,Accessories,Asia,5,2135.84,10679.2
+SO-100162,2024-04-29,USB-C Hub,Accessories,Europe,6,1453.13,8718.78
+SO-100163,2023-10-26,4K Monitor,Displays,Europe,4,29737.44,118949.76
+SO-100164,2023-10-24,Wireless Mouse,Accessories,Europe,4,240.8,963.2
+SO-100165,2023-11-02,Laptop Stand,Accessories,South America,6,2087.68,12526.08
+SO-100166,2024-08-17,HD Monitor,Displays,Asia,6,16501.81,99010.86
+SO-100167,2023-08-23,Standing Desk,Office Furniture,Europe,7,42603.12,298221.84
+SO-100168,2023-05-02,Portable Monitor,Displays,South America,3,7239.98,21719.94
+SO-100169,2023-09-02,Desk Lamp,Office Furniture,South America,4,1769.19,7076.76
+SO-100170,2023-01-17,Laptop Stand,Accessories,South America,3,2095.48,6286.44
+SO-100171,2023-03-19,HD Monitor,Displays,Asia,5,16794.08,83970.4
+SO-100172,2023-03-07,HD Monitor,Displays,Europe,2,16464.72,32929.44
+SO-100173,2024-07-17,Desk Lamp,Office Furniture,South America,4,1767.59,7070.36
+SO-100174,2024-06-11,Standing Desk,Office Furniture,Europe,2,42795.08,85590.16
+SO-100175,2024-05-23,Standing Desk,Office Furniture,Europe,5,42286.6,211433.0
+SO-100176,2023-12-04,Ergonomic Chair,Office Furniture,Europe,7,23983.2,167882.4
+SO-100177,2024-06-07,4K Monitor,Displays,South America,8,29390.43,235123.44
+SO-100178,2023-04-28,4K Monitor,Displays,Asia,4,29819.29,119277.16
+SO-100179,2024-10-19,Standing Desk,Office Furniture,Europe,1,41772.37,41772.37
+SO-100180,2024-01-01,USB-C Hub,Accessories,Europe,2,1466.65,2933.3
+SO-100181,2024-11-15,Laptop Stand,Accessories,Europe,1,2111.39,2111.39
+SO-100182,2023-04-22,Desk Lamp,Office Furniture,Asia,7,1804.4,12630.8
+SO-100183,2023-12-30,Laptop Stand,Accessories,Europe,8,2103.06,16824.48
+SO-100184,2024-05-23,USB-C Hub,Accessories,Asia,5,1447.46,7237.3
+SO-100185,2023-12-28,4K Monitor,Displays,Europe,2,29808.46,59616.92
+SO-100186,2023-11-22,Laptop Stand,Accessories,Europe,1,2081.83,2081.83
+SO-100187,2023-05-02,Desk Lamp,Office Furniture,South America,8,1770.81,14166.48
+SO-100188,2023-10-06,Standing Desk,Office Furniture,Europe,3,42258.06,126774.18
+SO-100189,2023-06-24,Laptop Stand,Accessories,North America,1,2113.26,2113.26
+SO-100190,2023-08-09,4K Monitor,Displays,Europe,2,29641.67,59283.34
+SO-100191,2024-05-14,Standing Desk,Office Furniture,Asia,3,42171.25,126513.75
+SO-100192,2024-04-05,Ergonomic Chair,Office Furniture,North America,6,23923.07,143538.42
+SO-100193,2024-03-19,USB-C Hub,Accessories,Europe,8,1461.42,11691.36
+SO-100194,2023-09-22,4K Monitor,Displays,North America,3,29486.56,88459.68
+SO-100195,2024-12-01,Portable Monitor,Displays,Asia,6,7164.93,42989.58
+SO-100196,2023-03-05,Portable Monitor,Displays,Asia,1,7177.54,7177.54
+SO-100197,2023-09-08,Wireless Mouse,Accessories,South America,1,245.36,245.36
+SO-100198,2023-03-28,USB-C Hub,Accessories,Europe,1,1424.84,1424.84
+SO-100199,2023-09-05,Desk Lamp,Office Furniture,South America,8,1809.0,14472.0
+SO-100200,2024-12-03,USB-C Hub,Accessories,North America,5,1425.65,7128.25
+SO-100201,2023-09-25,USB-C Hub,Accessories,South America,7,1448.43,10139.01
+SO-100202,2024-10-25,Laptop Stand,Accessories,Asia,1,2090.89,2090.89
+SO-100203,2023-12-28,Mechanical Keyboard,Accessories,South America,1,871.44,871.44
+SO-100204,2024-05-25,Mechanical Keyboard,Accessories,South America,7,893.46,6254.22
+SO-100205,2023-11-30,Laptop Stand,Accessories,Asia,1,2092.02,2092.02
+SO-100206,2023-07-14,Desk Lamp,Office Furniture,Europe,2,1762.21,3524.42
+SO-100207,2024-07-11,Wireless Mouse,Accessories,Asia,5,242.52,1212.6
+SO-100208,2024-12-08,USB-C Hub,Accessories,South America,5,1470.81,7354.05
+SO-100209,2023-07-12,Wireless Mouse,Accessories,South America,2,244.08,488.16
+SO-100210,2024-07-22,4K Monitor,Displays,South America,4,29605.89,118423.56
+SO-100211,2023-07-10,USB-C Hub,Accessories,North America,6,1450.67,8704.02
+SO-100212,2024-06-07,Ergonomic Chair,Office Furniture,Asia,4,24318.76,97275.04
+SO-100213,2024-07-29,4K Monitor,Displays,North America,4,29996.3,119985.2
+SO-100214,2023-11-25,Ergonomic Chair,Office Furniture,Asia,1,24272.06,24272.06
+SO-100215,2024-06-21,Portable Monitor,Displays,South America,4,7132.21,28528.84
+SO-100216,2023-07-18,HD Monitor,Displays,North America,7,16533.22,115732.54
+SO-100217,2023-02-27,Desk Lamp,Office Furniture,Asia,6,1807.91,10847.46
+SO-100218,2023-03-12,HD Monitor,Displays,South America,8,16201.41,129611.28
+SO-100219,2023-11-23,Standing Desk,Office Furniture,South America,2,42197.13,84394.26
+SO-100220,2024-10-20,Standing Desk,Office Furniture,Europe,1,42954.66,42954.66
+SO-100221,2023-04-04,4K Monitor,Displays,North America,5,29688.78,148443.9
+SO-100222,2023-11-29,Portable Monitor,Displays,South America,2,7306.09,14612.18
+SO-100223,2024-05-28,USB-C Hub,Accessories,South America,5,1452.65,7263.25
+SO-100224,2023-05-28,Desk Lamp,Office Furniture,Asia,8,1798.68,14389.44
+SO-100225,2024-06-10,Portable Monitor,Displays,South America,3,7227.45,21682.35
+SO-100226,2023-08-12,Standing Desk,Office Furniture,North America,5,41657.35,208286.75
+SO-100227,2024-08-13,USB-C Hub,Accessories,Asia,6,1436.03,8616.18
+SO-100228,2024-02-27,Ergonomic Chair,Office Furniture,North America,2,24303.91,48607.82
+SO-100229,2024-02-04,HD Monitor,Displays,South America,8,16726.44,133811.52
+SO-100230,2023-05-10,Mechanical Keyboard,Accessories,Asia,2,881.18,1762.36
+SO-100231,2023-12-05,Mechanical Keyboard,Accessories,South America,7,898.62,6290.34
+SO-100232,2024-09-17,4K Monitor,Displays,Asia,6,29474.35,176846.1
+SO-100233,2023-01-15,Laptop Stand,Accessories,North America,2,2107.14,4214.28
+SO-100234,2024-07-07,Mechanical Keyboard,Accessories,North America,6,894.1,5364.6
+SO-100235,2023-12-26,HD Monitor,Displays,Europe,2,16664.07,33328.14
+SO-100236,2024-06-09,Portable Monitor,Displays,Asia,5,7205.96,36029.8
+SO-100237,2024-04-29,Laptop Stand,Accessories,North America,8,2129.61,17036.88
+SO-100238,2023-11-12,Standing Desk,Office Furniture,South America,8,42129.95,337039.6
+SO-100239,2023-08-14,Ergonomic Chair,Office Furniture,North America,7,24149.8,169048.6
+SO-100240,2024-04-02,4K Monitor,Displays,Europe,4,29254.19,117016.76
+SO-100241,2023-04-13,Standing Desk,Office Furniture,North America,5,42906.64,214533.2
+SO-100242,2024-03-02,HD Monitor,Displays,Europe,3,16577.52,49732.56
+SO-100243,2023-03-11,Mechanical Keyboard,Accessories,Europe,8,896.35,7170.8
+SO-100244,2024-04-19,Wireless Mouse,Accessories,North America,4,236.63,946.52
+SO-100245,2024-04-03,Standing Desk,Office Furniture,Asia,7,41654.47,291581.29
+SO-100246,2023-03-03,Standing Desk,Office Furniture,South America,3,42519.91,127559.73
+SO-100247,2024-07-06,Ergonomic Chair,Office Furniture,South America,6,24068.85,144413.1
+SO-100248,2023-10-31,Mechanical Keyboard,Accessories,Europe,2,872.97,1745.94
+SO-100249,2024-07-28,USB-C Hub,Accessories,South America,6,1465.06,8790.36
+SO-100250,2023-01-31,Wireless Mouse,Accessories,South America,1,239.19,239.19
+SO-100251,2023-05-12,Wireless Mouse,Accessories,South America,1,243.89,243.89
+SO-100252,2023-12-27,USB-C Hub,Accessories,Europe,3,1448.73,4346.19
+SO-100253,2023-05-18,4K Monitor,Displays,South America,4,29560.39,118241.56
+SO-100254,2023-08-29,Wireless Mouse,Accessories,Asia,6,243.34,1460.04
+SO-100255,2024-04-27,Standing Desk,Office Furniture,North America,3,41623.05,124869.15
+SO-100256,2023-04-16,HD Monitor,Displays,Europe,1,16336.18,16336.18
+SO-100257,2024-05-09,USB-C Hub,Accessories,Asia,3,1447.15,4341.45
+SO-100258,2023-03-17,4K Monitor,Displays,North America,4,29744.02,118976.08
+SO-100259,2023-05-08,Ergonomic Chair,Office Furniture,Europe,5,23680.59,118402.95
+SO-100260,2024-03-04,Laptop Stand,Accessories,South America,6,2064.97,12389.82
+SO-100261,2024-08-02,Wireless Mouse,Accessories,North America,2,242.48,484.96
+SO-100262,2023-05-05,Wireless Mouse,Accessories,Europe,5,239.05,1195.25
+SO-100263,2023-08-07,Desk Lamp,Office Furniture,North America,6,1792.94,10757.64
+SO-100264,2024-11-06,Mechanical Keyboard,Accessories,Asia,7,873.47,6114.29
+SO-100265,2024-12-23,Portable Monitor,Displays,North America,5,7151.11,35755.55
+SO-100266,2024-02-29,Laptop Stand,Accessories,South America,7,2099.84,14698.88
+SO-100267,2023-11-23,Ergonomic Chair,Office Furniture,North America,2,24223.29,48446.58
+SO-100268,2023-09-11,Wireless Mouse,Accessories,South America,6,238.65,1431.9
+SO-100269,2024-03-23,Desk Lamp,Office Furniture,South America,1,1829.83,1829.83
+SO-100270,2024-03-07,Portable Monitor,Displays,South America,1,7150.71,7150.71
+SO-100271,2023-08-04,HD Monitor,Displays,South America,7,16387.29,114711.03
+SO-100272,2023-01-17,USB-C Hub,Accessories,North America,4,1472.29,5889.16
+SO-100273,2023-04-21,Standing Desk,Office Furniture,South America,5,42088.81,210444.05
+SO-100274,2024-11-30,Laptop Stand,Accessories,Asia,5,2088.41,10442.05
+SO-100275,2023-11-02,HD Monitor,Displays,South America,6,16474.4,98846.4
+SO-100276,2023-12-19,Laptop Stand,Accessories,South America,2,2128.41,4256.82
+SO-100277,2023-12-07,USB-C Hub,Accessories,Asia,2,1471.26,2942.52
+SO-100278,2024-07-25,HD Monitor,Displays,Europe,1,16365.23,16365.23
+SO-100279,2023-02-17,Mechanical Keyboard,Accessories,North America,7,889.62,6227.34
+SO-100280,2023-03-02,Wireless Mouse,Accessories,North America,2,240.72,481.44
+SO-100281,2023-07-21,USB-C Hub,Accessories,Europe,5,1435.7,7178.5
+SO-100282,2023-12-22,Mechanical Keyboard,Accessories,South America,4,889.5,3558.0
+SO-100283,2024-05-04,HD Monitor,Displays,Asia,2,16500.88,33001.76
+SO-100284,2023-12-25,Desk Lamp,Office Furniture,Europe,4,1820.52,7282.08
+SO-100285,2023-11-19,Mechanical Keyboard,Accessories,North America,1,900.75,900.75
+SO-100286,2024-11-15,Wireless Mouse,Accessories,Asia,2,239.71,479.42
+SO-100287,2023-04-28,Mechanical Keyboard,Accessories,Asia,2,888.1,1776.2
+SO-100288,2024-02-22,4K Monitor,Displays,South America,7,29695.97,207871.79
+SO-100289,2024-01-31,USB-C Hub,Accessories,Asia,5,1441.51,7207.55
+SO-100290,2023-12-12,HD Monitor,Displays,Asia,8,16597.13,132777.04
+SO-100291,2024-08-12,Wireless Mouse,Accessories,South America,4,240.29,961.16
+SO-100292,2023-07-14,Laptop Stand,Accessories,Europe,2,2079.64,4159.28
+SO-100293,2024-11-27,HD Monitor,Displays,South America,5,16342.12,81710.6
+SO-100294,2023-08-31,HD Monitor,Displays,Europe,8,16738.76,133910.08
+SO-100295,2024-02-02,4K Monitor,Displays,North America,5,29453.86,147269.3
+SO-100296,2024-01-16,Ergonomic Chair,Office Furniture,Europe,1,24393.68,24393.68
+SO-100297,2024-09-12,HD Monitor,Displays,North America,3,16415.25,49245.75
+SO-100298,2023-11-17,Desk Lamp,Office Furniture,North America,8,1805.24,14441.92
+SO-100299,2023-07-27,4K Monitor,Displays,South America,5,30205.84,151029.2
+SO-100300,2023-01-16,USB-C Hub,Accessories,South America,8,1434.67,11477.36
+SO-100301,2023-09-23,USB-C Hub,Accessories,North America,5,1422.48,7112.4
+SO-100302,2024-08-26,Laptop Stand,Accessories,South America,1,2127.02,2127.02
+SO-100303,2023-01-08,4K Monitor,Displays,North America,7,29256.09,204792.63
+SO-100304,2024-10-16,USB-C Hub,Accessories,Europe,7,1449.7,10147.9
+SO-100305,2024-02-01,Standing Desk,Office Furniture,Asia,6,41753.91,250523.46
+SO-100306,2023-04-13,HD Monitor,Displays,Europe,8,16544.25,132354.0
+SO-100307,2023-08-09,Desk Lamp,Office Furniture,Asia,2,1782.89,3565.78
+SO-100308,2024-02-09,Portable Monitor,Displays,South America,8,7187.04,57496.32
+SO-100309,2023-08-19,Laptop Stand,Accessories,North America,2,2109.45,4218.9
+SO-100310,2023-03-21,USB-C Hub,Accessories,North America,8,1435.38,11483.04
+SO-100311,2024-05-01,Ergonomic Chair,Office Furniture,South America,2,23831.98,47663.96
+SO-100312,2024-05-05,Laptop Stand,Accessories,Asia,5,2092.7,10463.5
+SO-100313,2023-03-28,USB-C Hub,Accessories,Asia,7,1429.28,10004.96
+SO-100314,2023-07-25,Standing Desk,Office Furniture,Europe,1,41822.52,41822.52
+SO-100315,2023-06-28,HD Monitor,Displays,Europe,1,16519.6,16519.6
+SO-100316,2024-04-26,Wireless Mouse,Accessories,Asia,7,239.54,1676.78
+SO-100317,2024-06-17,HD Monitor,Displays,Asia,1,16455.22,16455.22
+SO-100318,2024-06-14,HD Monitor,Displays,North America,5,16496.72,82483.6
+SO-100319,2024-11-16,Desk Lamp,Office Furniture,Asia,8,1788.2,14305.6
+SO-100320,2024-07-15,Ergonomic Chair,Office Furniture,Asia,5,24165.86,120829.3
+SO-100321,2023-08-23,Mechanical Keyboard,Accessories,North America,4,902.78,3611.12
+SO-100322,2023-03-20,Mechanical Keyboard,Accessories,Europe,4,885.87,3543.48
+SO-100323,2024-03-24,Portable Monitor,Displays,South America,6,7234.93,43409.58
+SO-100324,2024-10-30,Wireless Mouse,Accessories,Asia,5,239.92,1199.6
+SO-100325,2024-12-12,Laptop Stand,Accessories,North America,5,2107.68,10538.4
+SO-100326,2023-06-18,Mechanical Keyboard,Accessories,North America,2,903.94,1807.88
+SO-100327,2023-06-22,Wireless Mouse,Accessories,Asia,6,241.72,1450.32
+SO-100328,2023-01-28,Standing Desk,Office Furniture,Europe,6,41255.17,247531.02
+SO-100329,2023-04-14,Wireless Mouse,Accessories,South America,6,241.59,1449.54
+SO-100330,2024-02-10,Wireless Mouse,Accessories,Asia,1,243.47,243.47
+SO-100331,2024-02-04,Standing Desk,Office Furniture,South America,6,41906.93,251441.58
+SO-100332,2023-09-28,Mechanical Keyboard,Accessories,North America,6,898.86,5393.16
+SO-100333,2023-08-15,Desk Lamp,Office Furniture,Europe,2,1787.58,3575.16
+SO-100334,2024-08-28,Wireless Mouse,Accessories,North America,7,236.93,1658.51
+SO-100335,2023-12-02,Mechanical Keyboard,Accessories,Asia,5,891.26,4456.3
+SO-100336,2024-08-13,Mechanical Keyboard,Accessories,North America,4,874.37,3497.48
+SO-100337,2024-12-04,Ergonomic Chair,Office Furniture,Europe,6,23942.45,143654.7
+SO-100338,2023-08-20,Portable Monitor,Displays,Europe,5,7292.65,36463.25
+SO-100339,2023-05-28,HD Monitor,Displays,North America,5,16184.89,80924.45
+SO-100340,2024-11-26,USB-C Hub,Accessories,North America,3,1431.45,4294.35
+SO-100341,2024-04-08,Wireless Mouse,Accessories,Asia,8,238.02,1904.16
+SO-100342,2023-08-01,4K Monitor,Displays,South America,8,29481.32,235850.56
+SO-100343,2024-03-29,USB-C Hub,Accessories,North America,2,1444.7,2889.4
+SO-100344,2024-01-11,4K Monitor,Displays,Europe,6,29912.75,179476.5
+SO-100345,2024-10-23,Portable Monitor,Displays,North America,1,7268.71,7268.71
+SO-100346,2023-07-06,Desk Lamp,Office Furniture,South America,3,1808.91,5426.73
+SO-100347,2024-12-24,HD Monitor,Displays,Europe,8,16524.03,132192.24
+SO-100348,2024-11-14,Wireless Mouse,Accessories,South America,2,241.45,482.9
+SO-100349,2023-05-12,USB-C Hub,Accessories,North America,4,1437.5,5750.0
+SO-100350,2023-05-01,Desk Lamp,Office Furniture,North America,2,1815.43,3630.86
+SO-100351,2024-01-25,4K Monitor,Displays,Asia,6,29171.95,175031.7
+SO-100352,2023-02-02,Portable Monitor,Displays,Asia,4,7260.15,29040.6
+SO-100353,2023-08-07,HD Monitor,Displays,South America,5,16695.71,83478.55
+SO-100354,2023-11-14,Mechanical Keyboard,Accessories,South America,8,891.88,7135.04
+SO-100355,2024-12-08,Desk Lamp,Office Furniture,South America,5,1796.83,8984.15
+SO-100356,2024-12-25,Ergonomic Chair,Office Furniture,Asia,6,24096.07,144576.42
+SO-100357,2023-04-21,Standing Desk,Office Furniture,Europe,1,40798.16,40798.16
+SO-100358,2024-10-12,Desk Lamp,Office Furniture,Europe,2,1805.44,3610.88
+SO-100359,2023-03-08,USB-C Hub,Accessories,North America,8,1448.36,11586.88
+SO-100360,2024-06-30,USB-C Hub,Accessories,Europe,7,1449.27,10144.89
+SO-100361,2024-09-09,USB-C Hub,Accessories,Europe,6,1460.24,8761.44
+SO-100362,2024-10-12,Standing Desk,Office Furniture,North America,4,41968.6,167874.4
+SO-100363,2023-06-13,4K Monitor,Displays,North America,2,29163.64,58327.28
+SO-100364,2024-10-14,HD Monitor,Displays,Asia,7,16476.67,115336.69
+SO-100365,2023-03-26,Standing Desk,Office Furniture,Europe,7,42028.37,294198.59
+SO-100366,2024-01-14,Portable Monitor,Displays,South America,2,7208.28,14416.56
+SO-100367,2023-12-09,Standing Desk,Office Furniture,Europe,5,42068.01,210340.05
+SO-100368,2023-08-19,Standing Desk,Office Furniture,South America,5,42436.53,212182.65
+SO-100369,2023-01-17,Wireless Mouse,Accessories,Asia,4,237.89,951.56
+SO-100370,2024-07-17,Laptop Stand,Accessories,North America,8,2103.69,16829.52
+SO-100371,2023-09-02,Ergonomic Chair,Office Furniture,North America,1,24309.58,24309.58
+SO-100372,2024-04-28,Desk Lamp,Office Furniture,Asia,3,1768.78,5306.34
+SO-100373,2023-10-27,Mechanical Keyboard,Accessories,Asia,1,891.6,891.6
+SO-100374,2023-09-30,Laptop Stand,Accessories,Europe,6,2087.71,12526.26
+SO-100375,2024-10-08,4K Monitor,Displays,Asia,6,29390.64,176343.84
+SO-100376,2023-03-10,Ergonomic Chair,Office Furniture,South America,8,23782.85,190262.8
+SO-100377,2024-06-21,Mechanical Keyboard,Accessories,Europe,5,888.49,4442.45
+SO-100378,2024-06-29,Portable Monitor,Displays,North America,2,7332.57,14665.14
+SO-100379,2023-10-05,USB-C Hub,Accessories,Europe,4,1431.67,5726.68
+SO-100380,2023-07-11,USB-C Hub,Accessories,South America,1,1433.04,1433.04
+SO-100381,2023-01-04,4K Monitor,Displays,South America,6,29115.93,174695.58
+SO-100382,2024-11-14,HD Monitor,Displays,South America,6,16785.02,100710.12
+SO-100383,2024-11-22,Portable Monitor,Displays,South America,7,7166.71,50166.97
+SO-100384,2023-06-25,Laptop Stand,Accessories,North America,3,2099.46,6298.38
+SO-100385,2023-01-24,Desk Lamp,Office Furniture,Europe,3,1792.75,5378.25
+SO-100386,2023-03-31,Wireless Mouse,Accessories,North America,1,238.23,238.23
+SO-100387,2023-02-19,Desk Lamp,Office Furniture,North America,4,1795.77,7183.08
+SO-100388,2024-08-29,Wireless Mouse,Accessories,South America,4,246.41,985.64
+SO-100389,2024-10-13,Ergonomic Chair,Office Furniture,South America,7,24334.1,170338.7
+SO-100390,2023-04-22,Laptop Stand,Accessories,North America,7,2082.09,14574.63
+SO-100391,2024-06-29,Laptop Stand,Accessories,Asia,2,2113.6,4227.2
+SO-100392,2023-05-11,Wireless Mouse,Accessories,Asia,3,238.5,715.5
+SO-100393,2023-09-26,Ergonomic Chair,Office Furniture,North America,5,23573.67,117868.35
+SO-100394,2024-03-13,Mechanical Keyboard,Accessories,South America,3,899.07,2697.21
+SO-100395,2024-06-09,Portable Monitor,Displays,South America,1,7283.53,7283.53
+SO-100396,2024-09-30,Ergonomic Chair,Office Furniture,Asia,7,24251.05,169757.35
+SO-100397,2023-02-02,Desk Lamp,Office Furniture,Asia,6,1791.54,10749.24
+SO-100398,2023-05-24,Ergonomic Chair,Office Furniture,Europe,5,23959.97,119799.85
+SO-100399,2023-07-24,Laptop Stand,Accessories,South America,3,2115.75,6347.25
+SO-100400,2023-08-15,Ergonomic Chair,Office Furniture,Europe,7,24093.96,168657.72
+SO-100401,2024-12-29,Desk Lamp,Office Furniture,South America,1,1792.91,1792.91
+SO-100402,2024-07-21,Laptop Stand,Accessories,North America,4,2066.0,8264.0
+SO-100403,2023-08-22,Mechanical Keyboard,Accessories,North America,7,891.01,6237.07
+SO-100404,2024-12-10,Desk Lamp,Office Furniture,South America,8,1819.42,14555.36
+SO-100405,2023-12-31,Mechanical Keyboard,Accessories,Europe,3,879.34,2638.02
+SO-100406,2024-01-01,4K Monitor,Displays,Europe,6,29688.43,178130.58
+SO-100407,2023-11-13,USB-C Hub,Accessories,South America,2,1454.81,2909.62
+SO-100408,2023-04-16,Mechanical Keyboard,Accessories,North America,1,896.68,896.68
+SO-100409,2024-11-13,Ergonomic Chair,Office Furniture,Asia,3,24209.27,72627.81
+SO-100410,2023-01-11,Mechanical Keyboard,Accessories,Europe,8,883.82,7070.56
+SO-100411,2023-05-08,Portable Monitor,Displays,North America,6,7083.58,42501.48
+SO-100412,2023-06-17,Portable Monitor,Displays,South America,4,7161.59,28646.36
+SO-100413,2023-07-23,Wireless Mouse,Accessories,North America,3,242.64,727.92
+SO-100414,2023-04-07,Mechanical Keyboard,Accessories,North America,2,885.18,1770.36
+SO-100415,2023-01-14,Ergonomic Chair,Office Furniture,Asia,3,23833.43,71500.29
+SO-100416,2024-05-09,4K Monitor,Displays,South America,2,28962.7,57925.4
+SO-100417,2024-12-08,Mechanical Keyboard,Accessories,North America,2,905.6,1811.2
+SO-100418,2023-03-30,Standing Desk,Office Furniture,Asia,6,42346.8,254080.8
+SO-100419,2023-08-05,USB-C Hub,Accessories,Asia,2,1461.16,2922.32
+SO-100420,2024-01-05,Wireless Mouse,Accessories,South America,1,242.83,242.83
+SO-100421,2024-11-08,Standing Desk,Office Furniture,North America,5,42242.22,211211.1
+SO-100422,2024-05-21,Wireless Mouse,Accessories,South America,3,239.91,719.73
+SO-100423,2024-07-13,4K Monitor,Displays,Asia,4,29451.69,117806.76
+SO-100424,2024-02-29,Standing Desk,Office Furniture,South America,2,41820.42,83640.84
+SO-100425,2023-11-01,4K Monitor,Displays,Europe,2,30277.25,60554.5
+SO-100426,2023-05-26,4K Monitor,Displays,South America,4,29663.99,118655.96
+SO-100427,2024-09-22,Laptop Stand,Accessories,Asia,6,2090.26,12541.56
+SO-100428,2024-08-10,Mechanical Keyboard,Accessories,North America,4,894.14,3576.56
+SO-100429,2023-01-19,4K Monitor,Displays,South America,5,29201.79,146008.95
+SO-100430,2024-06-06,Desk Lamp,Office Furniture,South America,5,1827.08,9135.4
+SO-100431,2023-03-03,Wireless Mouse,Accessories,Europe,3,238.91,716.73
+SO-100432,2024-06-23,Desk Lamp,Office Furniture,Asia,3,1809.02,5427.06
+SO-100433,2024-08-25,HD Monitor,Displays,Europe,4,16675.89,66703.56
+SO-100434,2023-04-06,4K Monitor,Displays,Asia,1,29613.51,29613.51
+SO-100435,2023-11-13,Mechanical Keyboard,Accessories,South America,6,890.84,5345.04
+SO-100436,2023-04-01,Portable Monitor,Displays,South America,5,7200.78,36003.9
+SO-100437,2024-02-19,Mechanical Keyboard,Accessories,North America,3,889.5,2668.5
+SO-100438,2024-11-08,USB-C Hub,Accessories,South America,3,1441.64,4324.92
+SO-100439,2023-03-01,Ergonomic Chair,Office Furniture,Europe,3,23892.12,71676.36
+SO-100440,2023-10-18,Wireless Mouse,Accessories,Asia,6,244.06,1464.36
+SO-100441,2024-12-11,HD Monitor,Displays,South America,7,16482.09,115374.63
+SO-100442,2023-08-08,4K Monitor,Displays,Europe,1,29268.19,29268.19
+SO-100443,2023-04-07,Mechanical Keyboard,Accessories,Europe,4,885.4,3541.6
+SO-100444,2023-12-23,USB-C Hub,Accessories,Europe,1,1465.96,1465.96
+SO-100445,2024-01-07,Laptop Stand,Accessories,South America,4,2114.19,8456.76
+SO-100446,2024-04-28,Portable Monitor,Displays,Europe,2,7240.34,14480.68
+SO-100447,2023-08-18,Standing Desk,Office Furniture,Europe,3,41891.84,125675.52
+SO-100448,2024-11-28,Desk Lamp,Office Furniture,Europe,4,1810.32,7241.28
+SO-100449,2024-01-16,Mechanical Keyboard,Accessories,North America,3,884.27,2652.81
+SO-100450,2023-07-29,Wireless Mouse,Accessories,Europe,4,239.88,959.52
+SO-100451,2024-12-02,Wireless Mouse,Accessories,North America,7,242.83,1699.81
+SO-100452,2024-11-06,4K Monitor,Displays,North America,7,29757.91,208305.37
+SO-100453,2023-12-31,Mechanical Keyboard,Accessories,Asia,1,881.26,881.26
+SO-100454,2023-01-19,USB-C Hub,Accessories,North America,4,1437.59,5750.36
+SO-100455,2024-03-11,Desk Lamp,Office Furniture,Asia,7,1801.96,12613.72
+SO-100456,2024-02-10,Desk Lamp,Office Furniture,South America,5,1831.07,9155.35
+SO-100457,2023-04-19,Desk Lamp,Office Furniture,Asia,2,1765.52,3531.04
+SO-100458,2024-04-07,USB-C Hub,Accessories,Europe,5,1454.04,7270.2
+SO-100459,2024-09-05,Portable Monitor,Displays,North America,2,7100.92,14201.84
+SO-100460,2023-03-19,Portable Monitor,Displays,South America,1,7154.33,7154.33
+SO-100461,2024-06-12,Mechanical Keyboard,Accessories,South America,6,886.76,5320.56
+SO-100462,2023-04-13,4K Monitor,Displays,Asia,5,29375.95,146879.75
+SO-100463,2024-06-30,4K Monitor,Displays,North America,7,29342.53,205397.71
+SO-100464,2023-11-02,Laptop Stand,Accessories,North America,3,2100.15,6300.45
+SO-100465,2023-01-05,Ergonomic Chair,Office Furniture,Europe,7,23871.54,167100.78
+SO-100466,2024-12-06,Portable Monitor,Displays,North America,4,7094.7,28378.8
+SO-100467,2023-05-02,4K Monitor,Displays,South America,6,29730.06,178380.36
+SO-100468,2024-03-11,Ergonomic Chair,Office Furniture,North America,1,24180.69,24180.69
+SO-100469,2023-05-13,Ergonomic Chair,Office Furniture,Europe,1,24202.36,24202.36
+SO-100470,2024-11-12,4K Monitor,Displays,South America,7,29045.48,203318.36
+SO-100471,2024-06-22,USB-C Hub,Accessories,South America,7,1454.33,10180.31
+SO-100472,2024-08-10,Ergonomic Chair,Office Furniture,North America,8,24162.23,193297.84
+SO-100473,2023-11-12,Ergonomic Chair,Office Furniture,Europe,3,23752.51,71257.53
+SO-100474,2023-12-08,Standing Desk,Office Furniture,Asia,1,42003.85,42003.85
+SO-100475,2024-04-08,Mechanical Keyboard,Accessories,Asia,8,888.97,7111.76
+SO-100476,2024-07-26,HD Monitor,Displays,South America,5,16803.95,84019.75
+SO-100477,2024-09-10,Standing Desk,Office Furniture,South America,2,42808.29,85616.58
+SO-100478,2023-01-14,4K Monitor,Displays,South America,7,29009.01,203063.07
+SO-100479,2024-04-29,Standing Desk,Office Furniture,North America,8,43047.45,344379.6
+SO-100480,2023-03-21,Wireless Mouse,Accessories,North America,3,238.3,714.9
+SO-100481,2023-07-30,Wireless Mouse,Accessories,Asia,7,242.86,1700.02
+SO-100482,2024-08-28,Ergonomic Chair,Office Furniture,North America,7,24232.92,169630.44
+SO-100483,2023-07-02,Laptop Stand,Accessories,Europe,5,2079.09,10395.45
+SO-100484,2024-08-04,4K Monitor,Displays,North America,6,29645.51,177873.06
+SO-100485,2023-12-04,HD Monitor,Displays,South America,3,16482.26,49446.78
+SO-100486,2023-06-19,HD Monitor,Displays,North America,8,16591.46,132731.68
+SO-100487,2023-09-01,Standing Desk,Office Furniture,North America,8,42096.88,336775.04
+SO-100488,2024-01-23,Wireless Mouse,Accessories,North America,8,243.38,1947.04
+SO-100489,2024-07-12,Ergonomic Chair,Office Furniture,North America,6,24018.1,144108.6
+SO-100490,2024-03-18,Desk Lamp,Office Furniture,Asia,1,1796.98,1796.98
+SO-100491,2024-11-12,Portable Monitor,Displays,Europe,3,7278.92,21836.76
+SO-100492,2024-09-25,Laptop Stand,Accessories,South America,4,2112.19,8448.76
+SO-100493,2024-07-03,Mechanical Keyboard,Accessories,Europe,8,896.51,7172.08
+SO-100494,2024-03-16,Portable Monitor,Displays,Asia,5,7152.15,35760.75
+SO-100495,2023-07-31,HD Monitor,Displays,Asia,5,16327.53,81637.65
+SO-100496,2023-10-29,Mechanical Keyboard,Accessories,Asia,2,884.95,1769.9
+SO-100497,2023-03-28,Laptop Stand,Accessories,South America,7,2086.96,14608.72
+SO-100498,2023-10-01,Standing Desk,Office Furniture,North America,3,42330.2,126990.6
+SO-100499,2024-11-07,USB-C Hub,Accessories,Asia,1,1464.15,1464.15
+SO-100500,2023-11-07,Mechanical Keyboard,Accessories,South America,8,888.62,7108.96
+SO-100501,2023-03-25,Portable Monitor,Displays,South America,2,7303.03,14606.06
+SO-100502,2024-04-20,Mechanical Keyboard,Accessories,Asia,1,902.18,902.18
+SO-100503,2024-12-03,Standing Desk,Office Furniture,Asia,1,42102.23,42102.23
+SO-100504,2024-09-25,Desk Lamp,Office Furniture,South America,4,1785.21,7140.84
+SO-100505,2023-07-20,Standing Desk,Office Furniture,Asia,1,42661.66,42661.66
+SO-100506,2023-11-28,Standing Desk,Office Furniture,South America,7,41974.37,293820.59
+SO-100507,2024-01-23,USB-C Hub,Accessories,North America,5,1451.83,7259.15
+SO-100508,2023-06-30,USB-C Hub,Accessories,Europe,3,1445.08,4335.24
+SO-100509,2023-07-16,Laptop Stand,Accessories,North America,1,2081.31,2081.31
+SO-100510,2023-06-22,HD Monitor,Displays,North America,4,16257.67,65030.68
+SO-100511,2024-12-27,Desk Lamp,Office Furniture,Europe,2,1811.39,3622.78
+SO-100512,2024-06-28,Ergonomic Chair,Office Furniture,North America,8,23811.98,190495.84
+SO-100513,2024-09-05,Portable Monitor,Displays,Europe,3,7420.29,22260.87
+SO-100514,2024-08-19,Desk Lamp,Office Furniture,Europe,4,1780.45,7121.8
+SO-100515,2024-12-01,Portable Monitor,Displays,Asia,1,7109.47,7109.47
+SO-100516,2023-03-18,Laptop Stand,Accessories,South America,2,2110.71,4221.42
+SO-100517,2024-10-05,HD Monitor,Displays,South America,2,16752.34,33504.68
+SO-100518,2023-02-18,4K Monitor,Displays,Europe,1,29519.05,29519.05
+SO-100519,2023-12-14,Wireless Mouse,Accessories,Europe,6,241.88,1451.28
+SO-100520,2024-03-09,Ergonomic Chair,Office Furniture,South America,8,23557.55,188460.4
+SO-100521,2023-09-19,Portable Monitor,Displays,North America,8,7151.22,57209.76
+SO-100522,2023-04-17,Ergonomic Chair,Office Furniture,Asia,3,23742.33,71226.99
+SO-100523,2023-05-21,4K Monitor,Displays,Europe,7,28940.96,202586.72
+SO-100524,2024-08-25,Ergonomic Chair,Office Furniture,North America,5,24028.08,120140.4
+SO-100525,2023-08-21,Standing Desk,Office Furniture,Asia,1,41058.01,41058.01
+SO-100526,2023-08-15,4K Monitor,Displays,Europe,1,29109.95,29109.95
+SO-100527,2024-11-05,HD Monitor,Displays,North America,5,16411.36,82056.8
+SO-100528,2023-04-16,Mechanical Keyboard,Accessories,Asia,4,882.6,3530.4
+SO-100529,2024-10-30,Ergonomic Chair,Office Furniture,North America,1,24095.14,24095.14
+SO-100530,2024-11-03,Standing Desk,Office Furniture,Asia,8,42128.34,337026.72
+SO-100531,2024-03-12,Portable Monitor,Displays,North America,6,7264.35,43586.1
+SO-100532,2023-05-01,Desk Lamp,Office Furniture,Europe,5,1813.54,9067.7
+SO-100533,2023-04-24,Desk Lamp,Office Furniture,South America,8,1820.53,14564.24
+SO-100534,2023-07-27,Ergonomic Chair,Office Furniture,North America,8,23999.54,191996.32
+SO-100535,2024-02-26,4K Monitor,Displays,South America,8,29589.52,236716.16
+SO-100536,2023-04-23,Wireless Mouse,Accessories,Asia,3,241.73,725.19
+SO-100537,2023-11-29,Wireless Mouse,Accessories,South America,8,240.84,1926.72
+SO-100538,2023-03-26,USB-C Hub,Accessories,North America,5,1444.24,7221.2
+SO-100539,2024-01-30,HD Monitor,Displays,Asia,6,16445.15,98670.9
+SO-100540,2023-01-16,Ergonomic Chair,Office Furniture,South America,7,23803.79,166626.53
+SO-100541,2024-06-01,HD Monitor,Displays,South America,2,16569.57,33139.14
+SO-100542,2023-02-10,Wireless Mouse,Accessories,North America,4,240.27,961.08
+SO-100543,2023-05-23,USB-C Hub,Accessories,South America,2,1440.38,2880.76
+SO-100544,2023-05-08,Standing Desk,Office Furniture,North America,3,41721.86,125165.58
+SO-100545,2024-08-29,Standing Desk,Office Furniture,Asia,4,41491.63,165966.52
+SO-100546,2023-02-08,Laptop Stand,Accessories,Europe,7,2120.56,14843.92
+SO-100547,2023-11-10,Desk Lamp,Office Furniture,Asia,7,1801.42,12609.94
+SO-100548,2024-03-07,Ergonomic Chair,Office Furniture,Asia,4,23792.93,95171.72
+SO-100549,2024-01-12,Standing Desk,Office Furniture,North America,3,42339.59,127018.77
+SO-100550,2024-05-11,Desk Lamp,Office Furniture,Asia,5,1789.91,8949.55
+SO-100551,2024-08-09,Portable Monitor,Displays,South America,8,7098.73,56789.84
+SO-100552,2023-10-15,Laptop Stand,Accessories,Europe,8,2121.45,16971.6
+SO-100553,2024-08-27,Portable Monitor,Displays,Europe,2,7161.33,14322.66
+SO-100554,2023-08-21,Laptop Stand,Accessories,South America,2,2091.41,4182.82
+SO-100555,2024-12-19,Laptop Stand,Accessories,North America,6,2100.86,12605.16
+SO-100556,2024-01-04,Portable Monitor,Displays,Europe,3,7282.27,21846.81
+SO-100557,2024-06-21,4K Monitor,Displays,Asia,2,29505.91,59011.82
+SO-100558,2024-09-30,4K Monitor,Displays,Europe,1,29146.26,29146.26
+SO-100559,2024-08-01,Laptop Stand,Accessories,South America,4,2111.42,8445.68
+SO-100560,2024-09-13,HD Monitor,Displays,Europe,4,16419.98,65679.92
+SO-100561,2024-01-27,Wireless Mouse,Accessories,South America,5,245.04,1225.2
+SO-100562,2023-02-01,Portable Monitor,Displays,North America,2,7199.92,14399.84
+SO-100563,2023-12-26,4K Monitor,Displays,Asia,6,28840.66,173043.96
+SO-100564,2023-05-13,Standing Desk,Office Furniture,Asia,6,42150.09,252900.54
+SO-100565,2024-10-11,4K Monitor,Displays,North America,4,30073.66,120294.64
+SO-100566,2023-06-22,HD Monitor,Displays,North America,2,16760.03,33520.06
+SO-100567,2023-06-16,Wireless Mouse,Accessories,Asia,5,244.9,1224.5
+SO-100568,2023-07-02,Mechanical Keyboard,Accessories,Asia,6,880.92,5285.52
+SO-100569,2024-04-14,Laptop Stand,Accessories,Asia,3,2119.16,6357.48
+SO-100570,2024-02-21,Laptop Stand,Accessories,North America,3,2084.84,6254.52
+SO-100571,2024-11-23,Laptop Stand,Accessories,Asia,5,2104.71,10523.55
+SO-100572,2023-10-31,Laptop Stand,Accessories,South America,3,2073.27,6219.81
+SO-100573,2023-07-26,Ergonomic Chair,Office Furniture,North America,4,23845.33,95381.32
+SO-100574,2023-02-05,Mechanical Keyboard,Accessories,Europe,3,883.98,2651.94
+SO-100575,2023-01-06,Laptop Stand,Accessories,Europe,3,2118.87,6356.61
+SO-100576,2023-09-30,Mechanical Keyboard,Accessories,South America,6,897.13,5382.78
+SO-100577,2024-11-06,Laptop Stand,Accessories,Europe,4,2105.81,8423.24
+SO-100578,2024-01-18,Portable Monitor,Displays,Europe,4,7102.77,28411.08
+SO-100579,2024-10-14,Wireless Mouse,Accessories,Asia,6,239.75,1438.5
+SO-100580,2023-03-16,Laptop Stand,Accessories,North America,3,2084.33,6252.99
+SO-100581,2023-03-10,Wireless Mouse,Accessories,South America,1,242.59,242.59
+SO-100582,2024-08-31,Standing Desk,Office Furniture,South America,7,42494.84,297463.88
+SO-100583,2023-03-19,Ergonomic Chair,Office Furniture,Asia,1,24253.53,24253.53
+SO-100584,2023-02-07,USB-C Hub,Accessories,Asia,5,1439.05,7195.25
+SO-100585,2023-10-22,Mechanical Keyboard,Accessories,Asia,3,865.62,2596.86
+SO-100586,2024-11-06,Wireless Mouse,Accessories,South America,2,236.25,472.5
+SO-100587,2024-05-18,HD Monitor,Displays,South America,1,16734.57,16734.57
+SO-100588,2023-03-14,Ergonomic Chair,Office Furniture,Europe,8,23903.7,191229.6
+SO-100589,2024-09-03,4K Monitor,Displays,Europe,4,29278.54,117114.16
+SO-100590,2024-09-07,Desk Lamp,Office Furniture,Asia,3,1829.57,5488.71
+SO-100591,2024-08-07,Laptop Stand,Accessories,North America,6,2126.57,12759.42
+SO-100592,2024-10-20,USB-C Hub,Accessories,South America,1,1450.35,1450.35
+SO-100593,2023-06-25,HD Monitor,Displays,South America,5,16451.59,82257.95
+SO-100594,2024-12-16,USB-C Hub,Accessories,Asia,4,1448.08,5792.32
+SO-100595,2023-08-23,Standing Desk,Office Furniture,Europe,5,42095.41,210477.05
+SO-100596,2024-08-08,Mechanical Keyboard,Accessories,Europe,1,904.24,904.24
+SO-100597,2024-02-27,HD Monitor,Displays,Europe,8,16569.71,132557.68
+SO-100598,2024-07-23,4K Monitor,Displays,Asia,2,29714.18,59428.36
+SO-100599,2024-04-03,Wireless Mouse,Accessories,South America,6,243.31,1459.86
+SO-100600,2024-04-14,HD Monitor,Displays,Asia,6,16307.0,97842.0
+SO-100601,2024-03-25,HD Monitor,Displays,South America,3,16624.55,49873.65
+SO-100602,2024-07-22,USB-C Hub,Accessories,South America,2,1445.73,2891.46
+SO-100603,2024-06-23,Mechanical Keyboard,Accessories,Asia,3,867.61,2602.83
+SO-100604,2023-04-09,Wireless Mouse,Accessories,Europe,7,235.38,1647.66
+SO-100605,2024-08-26,Wireless Mouse,Accessories,Asia,8,238.05,1904.4
+SO-100606,2024-01-27,HD Monitor,Displays,Europe,8,16587.65,132701.2
+SO-100607,2023-08-24,Wireless Mouse,Accessories,Asia,2,240.77,481.54
+SO-100608,2024-01-11,Standing Desk,Office Furniture,South America,5,42077.43,210387.15
+SO-100609,2024-12-06,USB-C Hub,Accessories,Europe,2,1478.29,2956.58
+SO-100610,2024-09-18,Portable Monitor,Displays,Asia,6,7108.63,42651.78
+SO-100611,2024-08-31,Portable Monitor,Displays,North America,4,7198.02,28792.08
+SO-100612,2023-12-04,HD Monitor,Displays,Asia,6,16550.23,99301.38
+SO-100613,2024-07-26,Desk Lamp,Office Furniture,Europe,6,1786.75,10720.5
+SO-100614,2023-10-09,Mechanical Keyboard,Accessories,Europe,8,890.25,7122.0
+SO-100615,2024-05-15,USB-C Hub,Accessories,Asia,4,1426.8,5707.2
+SO-100616,2024-04-11,USB-C Hub,Accessories,North America,3,1470.44,4411.32
+SO-100617,2023-07-02,Mechanical Keyboard,Accessories,Asia,5,883.93,4419.65
+SO-100618,2023-07-14,USB-C Hub,Accessories,Asia,2,1479.46,2958.92
+SO-100619,2023-02-14,Laptop Stand,Accessories,Europe,1,2099.32,2099.32
+SO-100620,2023-04-13,Ergonomic Chair,Office Furniture,North America,5,24246.73,121233.65
+SO-100621,2023-11-13,Laptop Stand,Accessories,Europe,7,2098.88,14692.16
+SO-100622,2023-12-15,Desk Lamp,Office Furniture,North America,5,1799.45,8997.25
+SO-100623,2023-05-01,Ergonomic Chair,Office Furniture,Europe,7,23859.83,167018.81
+SO-100624,2023-11-01,Standing Desk,Office Furniture,Asia,2,42050.03,84100.06
+SO-100625,2024-03-17,Mechanical Keyboard,Accessories,North America,4,892.83,3571.32
+SO-100626,2023-06-19,Standing Desk,Office Furniture,Asia,5,41670.61,208353.05
+SO-100627,2023-09-04,Portable Monitor,Displays,North America,3,7191.0,21573.0
+SO-100628,2023-09-26,Standing Desk,Office Furniture,South America,1,41743.76,41743.76
+SO-100629,2024-01-04,Laptop Stand,Accessories,Asia,1,2148.29,2148.29
+SO-100630,2023-09-25,Standing Desk,Office Furniture,Europe,8,41962.31,335698.48
+SO-100631,2024-06-21,4K Monitor,Displays,Asia,5,29955.84,149779.2
+SO-100632,2023-08-28,Wireless Mouse,Accessories,North America,3,240.03,720.09
+SO-100633,2023-11-13,HD Monitor,Displays,North America,3,16542.78,49628.34
+SO-100634,2023-10-05,Mechanical Keyboard,Accessories,South America,1,878.24,878.24
+SO-100635,2023-05-14,Standing Desk,Office Furniture,South America,8,41812.23,334497.84
+SO-100636,2024-05-15,Laptop Stand,Accessories,North America,1,2104.42,2104.42
+SO-100637,2023-06-21,USB-C Hub,Accessories,Europe,7,1473.0,10311.0
+SO-100638,2024-08-01,4K Monitor,Displays,North America,2,29565.48,59130.96
+SO-100639,2024-11-23,HD Monitor,Displays,Europe,3,16728.31,50184.93
+SO-100640,2024-05-04,Wireless Mouse,Accessories,Europe,3,242.04,726.12
+SO-100641,2024-10-30,Desk Lamp,Office Furniture,Europe,7,1829.29,12805.03
+SO-100642,2024-09-15,Desk Lamp,Office Furniture,Asia,1,1798.94,1798.94
+SO-100643,2023-12-18,Ergonomic Chair,Office Furniture,North America,3,24573.65,73720.95
+SO-100644,2024-07-16,Portable Monitor,Displays,South America,3,7165.05,21495.15
+SO-100645,2023-08-28,HD Monitor,Displays,Asia,3,16373.53,49120.59
+SO-100646,2023-12-03,4K Monitor,Displays,South America,2,29143.03,58286.06
+SO-100647,2024-01-26,4K Monitor,Displays,North America,8,30187.65,241501.2
+SO-100648,2024-12-02,Mechanical Keyboard,Accessories,Asia,4,897.29,3589.16
+SO-100649,2024-09-11,Wireless Mouse,Accessories,South America,4,239.7,958.8
+SO-100650,2023-12-24,USB-C Hub,Accessories,North America,4,1468.11,5872.44
+SO-100651,2024-04-21,HD Monitor,Displays,South America,8,16613.47,132907.76
+SO-100652,2023-05-28,Mechanical Keyboard,Accessories,Europe,3,907.5,2722.5
+SO-100653,2024-08-10,Mechanical Keyboard,Accessories,South America,3,876.22,2628.66
+SO-100654,2024-02-08,Desk Lamp,Office Furniture,Europe,3,1795.22,5385.66
+SO-100655,2024-01-24,Laptop Stand,Accessories,South America,3,2090.29,6270.87
+SO-100656,2024-07-13,4K Monitor,Displays,North America,1,28917.76,28917.76
+SO-100657,2024-04-07,4K Monitor,Displays,Europe,5,29812.8,149064.0
+SO-100658,2023-02-22,Ergonomic Chair,Office Furniture,Europe,1,23935.1,23935.1
+SO-100659,2023-07-30,Ergonomic Chair,Office Furniture,North America,2,24177.51,48355.02
+SO-100660,2023-05-10,USB-C Hub,Accessories,Europe,2,1484.22,2968.44
+SO-100661,2024-06-20,Desk Lamp,Office Furniture,Europe,3,1793.64,5380.92
+SO-100662,2023-01-26,Laptop Stand,Accessories,North America,7,2091.16,14638.12
+SO-100663,2023-05-28,Desk Lamp,Office Furniture,Asia,5,1802.14,9010.7
+SO-100664,2024-03-12,HD Monitor,Displays,Asia,8,16662.9,133303.2
+SO-100665,2024-05-22,Mechanical Keyboard,Accessories,South America,3,884.96,2654.88
+SO-100666,2024-01-03,Ergonomic Chair,Office Furniture,Asia,8,23848.57,190788.56
+SO-100667,2024-09-20,Wireless Mouse,Accessories,North America,1,243.04,243.04
+SO-100668,2024-11-01,Ergonomic Chair,Office Furniture,North America,5,24090.87,120454.35
+SO-100669,2023-04-07,Wireless Mouse,Accessories,Europe,7,235.58,1649.06
+SO-100670,2024-11-26,USB-C Hub,Accessories,Europe,5,1432.23,7161.15
+SO-100671,2024-03-24,Portable Monitor,Displays,North America,8,7308.09,58464.72
+SO-100672,2024-04-09,Standing Desk,Office Furniture,South America,3,42168.81,126506.43
+SO-100673,2023-03-11,HD Monitor,Displays,Asia,1,16374.24,16374.24
+SO-100674,2024-03-29,Mechanical Keyboard,Accessories,Asia,7,888.48,6219.36
+SO-100675,2024-06-13,USB-C Hub,Accessories,North America,1,1450.19,1450.19
+SO-100676,2024-02-28,Desk Lamp,Office Furniture,South America,7,1813.24,12692.68
+SO-100677,2023-03-03,Ergonomic Chair,Office Furniture,North America,6,23674.02,142044.12
+SO-100678,2024-01-17,Mechanical Keyboard,Accessories,Europe,7,882.52,6177.64
+SO-100679,2024-11-14,Laptop Stand,Accessories,Europe,4,2105.73,8422.92
+SO-100680,2024-06-12,USB-C Hub,Accessories,South America,8,1448.55,11588.4
+SO-100681,2023-04-11,Mechanical Keyboard,Accessories,Europe,2,895.09,1790.18
+SO-100682,2024-12-01,Desk Lamp,Office Furniture,North America,4,1777.87,7111.48
+SO-100683,2024-11-30,Portable Monitor,Displays,Europe,1,7225.71,7225.71
+SO-100684,2023-05-04,Mechanical Keyboard,Accessories,Europe,7,899.72,6298.04
+SO-100685,2024-08-07,Portable Monitor,Displays,North America,6,7235.05,43410.3
+SO-100686,2023-10-24,HD Monitor,Displays,North America,7,16522.95,115660.65
+SO-100687,2024-03-09,Wireless Mouse,Accessories,North America,7,240.27,1681.89
+SO-100688,2023-11-21,HD Monitor,Displays,Europe,3,16362.25,49086.75
+SO-100689,2024-07-25,Mechanical Keyboard,Accessories,Europe,1,889.36,889.36
+SO-100690,2024-12-28,USB-C Hub,Accessories,Europe,8,1468.27,11746.16
+SO-100691,2024-08-03,Desk Lamp,Office Furniture,Asia,4,1797.86,7191.44
+SO-100692,2024-11-10,Ergonomic Chair,Office Furniture,North America,1,23786.45,23786.45
+SO-100693,2024-11-21,Mechanical Keyboard,Accessories,South America,8,885.62,7084.96
+SO-100694,2023-03-07,Desk Lamp,Office Furniture,South America,8,1803.62,14428.96
+SO-100695,2023-07-04,4K Monitor,Displays,North America,4,29389.81,117559.24
+SO-100696,2024-06-10,Desk Lamp,Office Furniture,Europe,7,1808.74,12661.18
+SO-100697,2024-03-06,Ergonomic Chair,Office Furniture,North America,1,24125.48,24125.48
+SO-100698,2023-02-06,Laptop Stand,Accessories,Europe,1,2118.67,2118.67
+SO-100699,2023-03-11,4K Monitor,Displays,Europe,3,29919.95,89759.85
+SO-100700,2024-01-15,4K Monitor,Displays,North America,6,29793.78,178762.68
+SO-100701,2024-03-25,Ergonomic Chair,Office Furniture,North America,2,23775.78,47551.56
+SO-100702,2023-05-03,USB-C Hub,Accessories,Europe,1,1436.9,1436.9
+SO-100703,2023-05-06,Laptop Stand,Accessories,Asia,6,2098.41,12590.46
+SO-100704,2023-04-05,USB-C Hub,Accessories,Europe,7,1443.46,10104.22
+SO-100705,2024-02-17,USB-C Hub,Accessories,South America,6,1433.49,8600.94
+SO-100706,2023-01-06,Mechanical Keyboard,Accessories,Europe,7,886.07,6202.49
+SO-100707,2024-02-22,Wireless Mouse,Accessories,South America,7,239.36,1675.52
+SO-100708,2023-12-14,Standing Desk,Office Furniture,North America,5,41717.82,208589.1
+SO-100709,2023-12-07,Wireless Mouse,Accessories,Asia,5,239.74,1198.7
+SO-100710,2024-05-10,Desk Lamp,Office Furniture,South America,7,1821.21,12748.47
+SO-100711,2024-01-17,Wireless Mouse,Accessories,North America,3,240.98,722.94
+SO-100712,2024-06-15,Ergonomic Chair,Office Furniture,South America,1,24593.23,24593.23
+SO-100713,2024-07-11,Laptop Stand,Accessories,Europe,7,2103.58,14725.06
+SO-100714,2024-11-02,4K Monitor,Displays,Europe,3,29414.43,88243.29
+SO-100715,2024-08-06,USB-C Hub,Accessories,Asia,8,1450.06,11600.48
+SO-100716,2024-01-13,HD Monitor,Displays,Asia,4,16542.32,66169.28
+SO-100717,2023-12-26,HD Monitor,Displays,North America,7,16571.82,116002.74
+SO-100718,2023-06-22,4K Monitor,Displays,South America,1,30112.63,30112.63
+SO-100719,2024-03-13,Laptop Stand,Accessories,Asia,6,2082.25,12493.5
+SO-100720,2023-04-12,4K Monitor,Displays,South America,4,29753.42,119013.68
+SO-100721,2024-11-10,Desk Lamp,Office Furniture,Europe,4,1803.74,7214.96
+SO-100722,2024-09-08,HD Monitor,Displays,Asia,3,16240.77,48722.31
+SO-100723,2023-03-29,Laptop Stand,Accessories,Europe,8,2116.18,16929.44
+SO-100724,2024-07-27,Mechanical Keyboard,Accessories,South America,4,901.28,3605.12
+SO-100725,2023-03-27,Laptop Stand,Accessories,South America,7,2082.0,14574.0
+SO-100726,2024-06-10,Mechanical Keyboard,Accessories,South America,4,889.92,3559.68
+SO-100727,2023-03-06,Mechanical Keyboard,Accessories,Asia,1,874.64,874.64
+SO-100728,2023-12-23,Standing Desk,Office Furniture,South America,8,41471.3,331770.4
+SO-100729,2024-04-25,Wireless Mouse,Accessories,Europe,2,243.02,486.04
+SO-100730,2024-06-16,HD Monitor,Displays,Europe,3,16423.04,49269.12
+SO-100731,2023-11-02,Desk Lamp,Office Furniture,South America,7,1780.04,12460.28
+SO-100732,2024-11-03,Standing Desk,Office Furniture,North America,8,42096.37,336770.96
+SO-100733,2024-07-19,Mechanical Keyboard,Accessories,Asia,8,885.35,7082.8
+SO-100734,2023-06-02,Mechanical Keyboard,Accessories,North America,4,885.81,3543.24
+SO-100735,2024-05-04,Laptop Stand,Accessories,Asia,7,2115.53,14808.71
+SO-100736,2024-06-17,4K Monitor,Displays,Europe,3,29157.29,87471.87
+SO-100737,2023-09-01,Standing Desk,Office Furniture,Europe,6,41619.75,249718.5
+SO-100738,2024-06-22,USB-C Hub,Accessories,Europe,5,1452.23,7261.15
+SO-100739,2024-10-17,Mechanical Keyboard,Accessories,Europe,1,898.63,898.63
+SO-100740,2024-08-19,USB-C Hub,Accessories,Europe,4,1467.95,5871.8
+SO-100741,2024-07-10,Desk Lamp,Office Furniture,Europe,4,1788.03,7152.12
+SO-100742,2024-04-08,Wireless Mouse,Accessories,Asia,3,242.75,728.25
+SO-100743,2023-07-17,Laptop Stand,Accessories,South America,3,2083.53,6250.59
+SO-100744,2024-08-03,Mechanical Keyboard,Accessories,Asia,5,906.25,4531.25
+SO-100745,2023-09-23,Mechanical Keyboard,Accessories,Asia,1,879.91,879.91
+SO-100746,2024-01-24,Standing Desk,Office Furniture,South America,2,42557.96,85115.92
+SO-100747,2023-08-18,Wireless Mouse,Accessories,South America,7,238.92,1672.44
+SO-100748,2023-08-17,Laptop Stand,Accessories,North America,3,2142.28,6426.84
+SO-100749,2023-04-26,Standing Desk,Office Furniture,Asia,5,42248.35,211241.75
+SO-100750,2024-12-02,Portable Monitor,Displays,North America,5,7126.85,35634.25
+SO-100751,2023-04-18,Wireless Mouse,Accessories,North America,5,239.24,1196.2
+SO-100752,2023-03-04,HD Monitor,Displays,South America,4,16628.89,66515.56
+SO-100753,2024-11-14,Standing Desk,Office Furniture,North America,4,42442.11,169768.44
+SO-100754,2024-02-10,HD Monitor,Displays,South America,7,16488.33,115418.31
+SO-100755,2023-11-16,4K Monitor,Displays,South America,8,29513.17,236105.36
+SO-100756,2024-06-22,4K Monitor,Displays,South America,3,29723.71,89171.13
+SO-100757,2023-10-07,Portable Monitor,Displays,Asia,6,7209.49,43256.94
+SO-100758,2023-04-04,Mechanical Keyboard,Accessories,South America,8,878.49,7027.92
+SO-100759,2024-06-16,Desk Lamp,Office Furniture,North America,1,1785.37,1785.37
+SO-100760,2023-05-09,Standing Desk,Office Furniture,South America,7,42098.75,294691.25
+SO-100761,2024-02-08,Mechanical Keyboard,Accessories,North America,4,900.82,3603.28
+SO-100762,2024-11-23,Desk Lamp,Office Furniture,Europe,8,1829.09,14632.72
+SO-100763,2024-11-14,Desk Lamp,Office Furniture,North America,5,1814.03,9070.15
+SO-100764,2023-09-21,Ergonomic Chair,Office Furniture,Europe,7,24068.95,168482.65
+SO-100765,2024-07-23,Laptop Stand,Accessories,Asia,2,2115.73,4231.46
+SO-100766,2024-03-23,HD Monitor,Displays,Europe,2,16389.99,32779.98
+SO-100767,2023-12-16,Desk Lamp,Office Furniture,South America,8,1797.24,14377.92
+SO-100768,2023-04-13,Mechanical Keyboard,Accessories,Asia,5,882.67,4413.35
+SO-100769,2023-10-02,Desk Lamp,Office Furniture,Asia,5,1777.52,8887.6
+SO-100770,2024-04-20,Standing Desk,Office Furniture,South America,2,42140.09,84280.18
+SO-100771,2024-12-21,Portable Monitor,Displays,Europe,2,7213.36,14426.72
+SO-100772,2023-01-04,Laptop Stand,Accessories,Europe,7,2114.44,14801.08
+SO-100773,2024-06-07,4K Monitor,Displays,South America,3,29661.1,88983.3
+SO-100774,2024-09-09,Wireless Mouse,Accessories,Asia,5,241.08,1205.4
+SO-100775,2024-11-25,Standing Desk,Office Furniture,Asia,3,42233.78,126701.34
+SO-100776,2023-11-06,Laptop Stand,Accessories,Europe,3,2099.1,6297.3
+SO-100777,2023-03-28,Wireless Mouse,Accessories,North America,2,241.49,482.98
+SO-100778,2023-07-17,Ergonomic Chair,Office Furniture,North America,8,23825.73,190605.84
+SO-100779,2024-09-12,Portable Monitor,Displays,North America,8,7226.62,57812.96
+SO-100780,2024-10-02,Portable Monitor,Displays,North America,1,7248.13,7248.13
+SO-100781,2024-04-10,Wireless Mouse,Accessories,Asia,3,238.89,716.67
+SO-100782,2023-03-31,Ergonomic Chair,Office Furniture,North America,5,24012.44,120062.2
+SO-100783,2023-03-31,Portable Monitor,Displays,Asia,4,7155.1,28620.4
+SO-100784,2023-12-16,Ergonomic Chair,Office Furniture,South America,6,23873.64,143241.84
+SO-100785,2024-03-05,Desk Lamp,Office Furniture,South America,3,1779.75,5339.25
+SO-100786,2023-01-24,USB-C Hub,Accessories,Europe,1,1468.35,1468.35
+SO-100787,2024-05-15,USB-C Hub,Accessories,North America,3,1465.45,4396.35
+SO-100788,2024-02-02,Standing Desk,Office Furniture,South America,5,42225.72,211128.6
+SO-100789,2023-01-09,4K Monitor,Displays,North America,2,30081.8,60163.6
+SO-100790,2023-03-11,HD Monitor,Displays,Asia,7,16468.77,115281.39
+SO-100791,2023-11-28,USB-C Hub,Accessories,Asia,1,1493.96,1493.96
+SO-100792,2024-06-11,Portable Monitor,Displays,North America,1,7183.62,7183.62
+SO-100793,2024-08-25,Ergonomic Chair,Office Furniture,Asia,5,24061.25,120306.25
+SO-100794,2023-11-11,Wireless Mouse,Accessories,North America,5,239.54,1197.7
+SO-100795,2023-08-04,4K Monitor,Displays,North America,3,29609.84,88829.52
+SO-100796,2024-12-07,Standing Desk,Office Furniture,South America,3,42350.96,127052.88
+SO-100797,2023-12-01,USB-C Hub,Accessories,South America,1,1448.35,1448.35
+SO-100798,2023-08-19,USB-C Hub,Accessories,Europe,6,1475.76,8854.56
+SO-100799,2023-11-19,Desk Lamp,Office Furniture,South America,4,1804.3,7217.2
+SO-100800,2023-01-09,Wireless Mouse,Accessories,South America,1,241.15,241.15
+SO-100801,2023-08-09,Laptop Stand,Accessories,South America,4,2080.91,8323.64
+SO-100802,2024-01-12,HD Monitor,Displays,North America,8,16569.05,132552.4
+SO-100803,2024-11-01,Ergonomic Chair,Office Furniture,Europe,3,23967.83,71903.49
+SO-100804,2024-06-22,Mechanical Keyboard,Accessories,Asia,8,884.59,7076.72
+SO-100805,2024-07-24,HD Monitor,Displays,South America,3,16371.88,49115.64
+SO-100806,2024-02-02,Mechanical Keyboard,Accessories,South America,2,913.78,1827.56
+SO-100807,2023-03-22,Ergonomic Chair,Office Furniture,Europe,3,23936.77,71810.31
+SO-100808,2023-10-13,Portable Monitor,Displays,North America,3,7095.1,21285.3
+SO-100809,2024-12-28,HD Monitor,Displays,South America,1,16384.79,16384.79
+SO-100810,2023-02-02,Laptop Stand,Accessories,Europe,5,2098.92,10494.6
+SO-100811,2024-10-03,Mechanical Keyboard,Accessories,Europe,3,894.87,2684.61
+SO-100812,2024-05-14,Standing Desk,Office Furniture,South America,6,42233.01,253398.06
+SO-100813,2023-07-27,Portable Monitor,Displays,Asia,4,7248.72,28994.88
+SO-100814,2024-07-21,Laptop Stand,Accessories,Europe,4,2086.46,8345.84
+SO-100815,2024-09-02,HD Monitor,Displays,North America,4,16556.17,66224.68
+SO-100816,2023-02-01,Ergonomic Chair,Office Furniture,Europe,2,23789.75,47579.5
+SO-100817,2023-03-19,Ergonomic Chair,Office Furniture,South America,6,23851.29,143107.74
+SO-100818,2024-04-30,HD Monitor,Displays,Europe,1,16348.58,16348.58
+SO-100819,2024-12-30,Laptop Stand,Accessories,Asia,6,2075.04,12450.24
+SO-100820,2023-01-18,Portable Monitor,Displays,Europe,8,7276.62,58212.96
+SO-100821,2024-04-30,Portable Monitor,Displays,South America,7,7249.58,50747.06
+SO-100822,2023-04-10,4K Monitor,Displays,South America,4,29788.12,119152.48
+SO-100823,2024-04-19,Wireless Mouse,Accessories,Asia,3,240.59,721.77
+SO-100824,2024-03-31,HD Monitor,Displays,South America,7,16628.17,116397.19
+SO-100825,2023-03-08,Portable Monitor,Displays,Asia,3,7073.19,21219.57
+SO-100826,2024-05-11,Standing Desk,Office Furniture,Europe,4,42362.5,169450.0
+SO-100827,2024-10-16,4K Monitor,Displays,Asia,7,29552.25,206865.75
+SO-100828,2024-09-22,Laptop Stand,Accessories,South America,8,2113.17,16905.36
+SO-100829,2023-01-22,4K Monitor,Displays,South America,8,29612.11,236896.88
+SO-100830,2023-06-29,Mechanical Keyboard,Accessories,North America,1,881.22,881.22
+SO-100831,2023-06-25,Wireless Mouse,Accessories,Asia,8,236.9,1895.2
+SO-100832,2023-11-27,Portable Monitor,Displays,North America,1,7148.73,7148.73
+SO-100833,2023-04-15,Standing Desk,Office Furniture,Asia,5,42237.27,211186.35
+SO-100834,2024-09-15,Desk Lamp,Office Furniture,Asia,8,1812.42,14499.36
+SO-100835,2024-07-21,4K Monitor,Displays,Europe,6,29096.46,174578.76
+SO-100836,2024-08-13,Wireless Mouse,Accessories,South America,8,238.14,1905.12
+SO-100837,2023-05-25,Standing Desk,Office Furniture,South America,3,41696.24,125088.72
+SO-100838,2023-01-11,HD Monitor,Displays,North America,3,16441.04,49323.12
+SO-100839,2024-10-26,USB-C Hub,Accessories,North America,3,1430.25,4290.75
+SO-100840,2023-07-30,Desk Lamp,Office Furniture,North America,3,1774.4,5323.2
+SO-100841,2024-04-24,Ergonomic Chair,Office Furniture,South America,6,23802.76,142816.56
+SO-100842,2024-10-25,Ergonomic Chair,Office Furniture,Asia,4,24020.7,96082.8
+SO-100843,2023-01-27,USB-C Hub,Accessories,Asia,6,1432.88,8597.28
+SO-100844,2023-01-04,Standing Desk,Office Furniture,South America,4,41951.36,167805.44
+SO-100845,2023-01-04,HD Monitor,Displays,South America,3,16674.66,50023.98
+SO-100846,2023-04-25,4K Monitor,Displays,North America,2,29115.97,58231.94
+SO-100847,2023-02-07,Ergonomic Chair,Office Furniture,North America,5,23950.45,119752.25
+SO-100848,2024-08-21,Portable Monitor,Displays,Europe,8,7273.78,58190.24
+SO-100849,2024-03-18,Mechanical Keyboard,Accessories,Europe,7,886.28,6203.96
+SO-100850,2024-12-16,Laptop Stand,Accessories,Asia,3,2087.95,6263.85
+SO-100851,2024-08-08,Laptop Stand,Accessories,North America,4,2124.43,8497.72
+SO-100852,2024-12-04,Standing Desk,Office Furniture,Europe,6,41871.4,251228.4
+SO-100853,2023-06-24,Ergonomic Chair,Office Furniture,North America,5,24265.08,121325.4
+SO-100854,2023-07-30,Laptop Stand,Accessories,North America,1,2109.01,2109.01
+SO-100855,2024-09-12,Ergonomic Chair,Office Furniture,North America,5,23917.72,119588.6
+SO-100856,2023-06-28,Ergonomic Chair,Office Furniture,North America,1,24115.13,24115.13
+SO-100857,2023-02-11,Laptop Stand,Accessories,Asia,1,2106.73,2106.73
+SO-100858,2024-05-03,HD Monitor,Displays,Europe,6,16668.45,100010.7
+SO-100859,2024-08-07,Desk Lamp,Office Furniture,Europe,1,1790.13,1790.13
+SO-100860,2024-12-07,4K Monitor,Displays,Europe,3,29512.16,88536.48
+SO-100861,2024-11-08,Mechanical Keyboard,Accessories,Asia,5,889.45,4447.25
+SO-100862,2023-03-29,Ergonomic Chair,Office Furniture,South America,6,24169.0,145014.0
+SO-100863,2024-07-17,4K Monitor,Displays,Asia,4,29197.57,116790.28
+SO-100864,2024-09-09,4K Monitor,Displays,Asia,1,29800.01,29800.01
+SO-100865,2024-05-24,Ergonomic Chair,Office Furniture,Asia,7,24111.92,168783.44
+SO-100866,2024-08-21,Standing Desk,Office Furniture,Asia,8,41446.89,331575.12
+SO-100867,2024-09-03,Laptop Stand,Accessories,North America,8,2125.37,17002.96
+SO-100868,2023-11-22,HD Monitor,Displays,South America,6,16868.63,101211.78
+SO-100869,2023-01-30,Mechanical Keyboard,Accessories,North America,4,898.92,3595.68
+SO-100870,2023-11-30,Portable Monitor,Displays,Europe,8,7302.74,58421.92
+SO-100871,2023-05-28,HD Monitor,Displays,Asia,4,16514.09,66056.36
+SO-100872,2023-03-25,Laptop Stand,Accessories,Europe,2,2065.11,4130.22
+SO-100873,2023-04-02,Portable Monitor,Displays,North America,7,7067.22,49470.54
+SO-100874,2024-05-24,HD Monitor,Displays,South America,3,16542.09,49626.27
+SO-100875,2024-01-04,HD Monitor,Displays,North America,8,16402.32,131218.56
+SO-100876,2024-01-30,HD Monitor,Displays,North America,3,16349.09,49047.27
+SO-100877,2024-06-27,USB-C Hub,Accessories,South America,7,1449.09,10143.63
+SO-100878,2024-02-05,Mechanical Keyboard,Accessories,Asia,5,895.48,4477.4
+SO-100879,2024-04-04,Desk Lamp,Office Furniture,North America,4,1773.85,7095.4
+SO-100880,2023-03-04,Wireless Mouse,Accessories,South America,3,239.42,718.26
+SO-100881,2024-09-13,Laptop Stand,Accessories,South America,7,2131.71,14921.97
+SO-100882,2023-11-24,Portable Monitor,Displays,North America,1,7122.58,7122.58
+SO-100883,2023-04-24,Mechanical Keyboard,Accessories,Europe,4,897.74,3590.96
+SO-100884,2024-08-16,Portable Monitor,Displays,Europe,3,7165.1,21495.3
+SO-100885,2024-06-20,Ergonomic Chair,Office Furniture,North America,5,24130.99,120654.95
+SO-100886,2023-02-08,Portable Monitor,Displays,North America,3,7279.01,21837.03
+SO-100887,2023-05-21,Laptop Stand,Accessories,North America,6,2115.57,12693.42
+SO-100888,2023-01-12,Wireless Mouse,Accessories,North America,4,242.69,970.76
+SO-100889,2023-07-17,Desk Lamp,Office Furniture,Europe,2,1779.27,3558.54
+SO-100890,2023-03-14,Laptop Stand,Accessories,Europe,2,2123.39,4246.78
+SO-100891,2024-06-02,Desk Lamp,Office Furniture,North America,6,1784.65,10707.9
+SO-100892,2024-01-17,Mechanical Keyboard,Accessories,Europe,3,892.31,2676.93
+SO-100893,2024-12-16,Mechanical Keyboard,Accessories,North America,3,892.3,2676.9
+SO-100894,2024-07-01,Ergonomic Chair,Office Furniture,South America,6,24116.43,144698.58
+SO-100895,2024-03-22,Standing Desk,Office Furniture,North America,3,42141.52,126424.56
+SO-100896,2024-01-07,Desk Lamp,Office Furniture,South America,4,1784.81,7139.24
+SO-100897,2023-02-09,Ergonomic Chair,Office Furniture,Asia,2,23676.03,47352.06
+SO-100898,2023-02-21,USB-C Hub,Accessories,South America,3,1462.65,4387.95
+SO-100899,2024-03-25,Standing Desk,Office Furniture,Asia,6,42078.05,252468.3
+SO-100900,2023-01-04,Portable Monitor,Displays,Europe,5,7282.76,36413.8
+SO-100901,2023-01-31,Mechanical Keyboard,Accessories,Asia,8,889.6,7116.8
+SO-100902,2023-06-09,Mechanical Keyboard,Accessories,Europe,7,877.49,6142.43
+SO-100903,2024-10-07,Desk Lamp,Office Furniture,North America,1,1817.39,1817.39
+SO-100904,2023-12-02,USB-C Hub,Accessories,Europe,4,1444.63,5778.52
+SO-100905,2024-06-01,Ergonomic Chair,Office Furniture,Europe,3,24082.08,72246.24
+SO-100906,2023-10-28,Mechanical Keyboard,Accessories,North America,5,884.24,4421.2
+SO-100907,2023-05-07,USB-C Hub,Accessories,North America,3,1473.84,4421.52
+SO-100908,2023-09-28,USB-C Hub,Accessories,South America,8,1437.29,11498.32
+SO-100909,2023-03-08,USB-C Hub,Accessories,Asia,3,1445.11,4335.33
+SO-100910,2024-07-16,Portable Monitor,Displays,Europe,5,7207.74,36038.7
+SO-100911,2023-05-14,Standing Desk,Office Furniture,South America,1,41541.28,41541.28
+SO-100912,2023-10-02,Standing Desk,Office Furniture,North America,8,42138.82,337110.56
+SO-100913,2024-12-16,Ergonomic Chair,Office Furniture,Europe,8,24386.86,195094.88
+SO-100914,2024-03-08,USB-C Hub,Accessories,South America,7,1442.89,10100.23
+SO-100915,2023-12-01,Standing Desk,Office Furniture,Asia,3,42165.96,126497.88
+SO-100916,2024-02-01,4K Monitor,Displays,Europe,1,28688.92,28688.92
+SO-100917,2024-07-26,4K Monitor,Displays,Europe,6,29488.52,176931.12
+SO-100918,2023-07-05,Ergonomic Chair,Office Furniture,North America,4,23924.87,95699.48
+SO-100919,2024-04-09,Ergonomic Chair,Office Furniture,North America,8,23803.56,190428.48
+SO-100920,2024-09-29,Standing Desk,Office Furniture,North America,6,42454.21,254725.26
+SO-100921,2024-02-22,4K Monitor,Displays,South America,5,29403.76,147018.8
+SO-100922,2023-11-22,Portable Monitor,Displays,Asia,8,7187.22,57497.76
+SO-100923,2023-04-16,Ergonomic Chair,Office Furniture,Europe,7,23909.47,167366.29
+SO-100924,2023-07-01,USB-C Hub,Accessories,South America,4,1422.21,5688.84
+SO-100925,2024-11-21,Laptop Stand,Accessories,North America,1,2076.23,2076.23
+SO-100926,2024-01-31,Portable Monitor,Displays,North America,1,7269.2,7269.2
+SO-100927,2023-08-08,Wireless Mouse,Accessories,Europe,4,235.43,941.72
+SO-100928,2023-11-02,Laptop Stand,Accessories,South America,5,2083.91,10419.55
+SO-100929,2024-02-26,Ergonomic Chair,Office Furniture,Asia,1,23904.07,23904.07
+SO-100930,2024-01-28,Standing Desk,Office Furniture,South America,2,42732.32,85464.64
+SO-100931,2024-05-25,4K Monitor,Displays,North America,6,29726.74,178360.44
+SO-100932,2023-07-07,Laptop Stand,Accessories,South America,7,2088.3,14618.1
+SO-100933,2024-04-18,HD Monitor,Displays,North America,1,16715.24,16715.24
+SO-100934,2023-11-20,Portable Monitor,Displays,North America,5,7146.68,35733.4
+SO-100935,2024-11-17,4K Monitor,Displays,Asia,1,29797.68,29797.68
+SO-100936,2023-04-26,Wireless Mouse,Accessories,North America,6,237.23,1423.38
+SO-100937,2023-04-19,4K Monitor,Displays,South America,7,29816.61,208716.27
+SO-100938,2023-12-04,HD Monitor,Displays,South America,7,16432.99,115030.93
+SO-100939,2024-01-07,Ergonomic Chair,Office Furniture,Asia,5,23753.16,118765.8
+SO-100940,2024-05-19,Desk Lamp,Office Furniture,Europe,6,1796.09,10776.54
+SO-100941,2023-10-22,Standing Desk,Office Furniture,North America,8,42116.48,336931.84
+SO-100942,2024-10-29,Portable Monitor,Displays,Asia,5,7164.38,35821.9
+SO-100943,2023-12-13,Laptop Stand,Accessories,Asia,4,2111.63,8446.52
+SO-100944,2023-04-05,HD Monitor,Displays,South America,7,16403.81,114826.67
+SO-100945,2023-03-29,Mechanical Keyboard,Accessories,Asia,5,895.52,4477.6
+SO-100946,2024-12-11,Standing Desk,Office Furniture,North America,7,42185.73,295300.11
+SO-100947,2023-04-08,Desk Lamp,Office Furniture,North America,5,1798.9,8994.5
+SO-100948,2024-11-22,Desk Lamp,Office Furniture,South America,7,1792.06,12544.42
+SO-100949,2023-07-22,Laptop Stand,Accessories,North America,1,2103.18,2103.18
+SO-100950,2023-03-10,Laptop Stand,Accessories,South America,1,2111.56,2111.56
+SO-100951,2023-08-11,Desk Lamp,Office Furniture,North America,1,1837.11,1837.11
+SO-100952,2024-03-24,4K Monitor,Displays,Asia,5,29777.13,148885.65
+SO-100953,2023-11-09,Ergonomic Chair,Office Furniture,South America,6,24234.24,145405.44
+SO-100954,2024-07-27,HD Monitor,Displays,Europe,2,17009.6,34019.2
+SO-100955,2024-03-22,HD Monitor,Displays,North America,2,16585.13,33170.26
+SO-100956,2023-10-20,Portable Monitor,Displays,South America,7,7234.89,50644.23
+SO-100957,2024-04-08,Desk Lamp,Office Furniture,North America,7,1812.67,12688.69
+SO-100958,2024-12-10,Laptop Stand,Accessories,Asia,6,2078.81,12472.86
+SO-100959,2023-10-28,Desk Lamp,Office Furniture,South America,4,1792.01,7168.04
+SO-100960,2023-04-23,USB-C Hub,Accessories,Asia,4,1442.66,5770.64
+SO-100961,2023-10-26,HD Monitor,Displays,North America,1,16606.86,16606.86
+SO-100962,2024-09-05,Standing Desk,Office Furniture,South America,2,41926.85,83853.7
+SO-100963,2023-06-08,Standing Desk,Office Furniture,North America,8,42058.05,336464.4
+SO-100964,2024-11-23,Standing Desk,Office Furniture,Asia,3,42456.73,127370.19
+SO-100965,2024-03-05,Laptop Stand,Accessories,Asia,6,2118.13,12708.78
+SO-100966,2024-03-15,Desk Lamp,Office Furniture,Europe,6,1797.09,10782.54
+SO-100967,2023-08-20,Standing Desk,Office Furniture,Europe,3,41718.6,125155.8
+SO-100968,2024-11-02,Standing Desk,Office Furniture,North America,2,42476.82,84953.64
+SO-100969,2023-01-27,Wireless Mouse,Accessories,South America,6,242.36,1454.16
+SO-100970,2023-08-07,Ergonomic Chair,Office Furniture,North America,1,23614.5,23614.5
+SO-100971,2023-11-02,Standing Desk,Office Furniture,Europe,4,41868.48,167473.92
+SO-100972,2023-12-15,Ergonomic Chair,Office Furniture,Asia,8,24039.72,192317.76
+SO-100973,2023-12-13,USB-C Hub,Accessories,Asia,6,1461.29,8767.74
+SO-100974,2023-04-18,Ergonomic Chair,Office Furniture,Asia,7,24218.42,169528.94
+SO-100975,2023-06-14,Mechanical Keyboard,Accessories,Asia,1,892.53,892.53
+SO-100976,2023-03-11,HD Monitor,Displays,Asia,2,16596.57,33193.14
+SO-100977,2024-02-22,Portable Monitor,Displays,South America,3,7204.62,21613.86
+SO-100978,2023-09-14,HD Monitor,Displays,Europe,3,16388.81,49166.43
+SO-100979,2024-02-18,Portable Monitor,Displays,South America,2,7181.19,14362.38
+SO-100980,2024-03-06,USB-C Hub,Accessories,South America,8,1450.28,11602.24
+SO-100981,2024-05-27,Portable Monitor,Displays,South America,2,7197.5,14395.0
+SO-100982,2024-02-04,Portable Monitor,Displays,South America,6,7064.24,42385.44
+SO-100983,2024-04-18,Portable Monitor,Displays,South America,5,7171.38,35856.9
+SO-100984,2024-03-04,USB-C Hub,Accessories,North America,5,1450.81,7254.05
+SO-100985,2024-04-21,Laptop Stand,Accessories,South America,2,2094.09,4188.18
+SO-100986,2024-03-26,USB-C Hub,Accessories,Asia,3,1446.42,4339.26
+SO-100987,2023-08-19,HD Monitor,Displays,Europe,5,16580.52,82902.6
+SO-100988,2023-06-29,4K Monitor,Displays,Asia,3,29181.71,87545.13
+SO-100989,2024-07-28,Laptop Stand,Accessories,Europe,6,2065.81,12394.86
+SO-100990,2023-09-08,HD Monitor,Displays,Asia,1,16442.55,16442.55
+SO-100991,2024-02-05,USB-C Hub,Accessories,South America,1,1461.08,1461.08
+SO-100992,2023-05-24,USB-C Hub,Accessories,North America,6,1474.47,8846.82
+SO-100993,2023-11-11,Portable Monitor,Displays,Europe,5,7256.31,36281.55
+SO-100994,2024-01-22,Desk Lamp,Office Furniture,South America,1,1773.57,1773.57
+SO-100995,2024-04-01,USB-C Hub,Accessories,Europe,8,1446.63,11573.04
+SO-100996,2024-01-20,Desk Lamp,Office Furniture,South America,1,1804.62,1804.62
+SO-100997,2023-09-21,4K Monitor,Displays,North America,8,29552.39,236419.12
+SO-100998,2024-12-03,Mechanical Keyboard,Accessories,Asia,6,894.8,5368.8
+SO-100999,2024-01-10,Laptop Stand,Accessories,South America,8,2080.74,16645.92
+SO-101000,2024-08-13,Wireless Mouse,Accessories,South America,8,240.66,1925.28
+SO-101001,2024-06-21,Wireless Mouse,Accessories,North America,3,241.51,724.53
+SO-101002,2024-02-12,Laptop Stand,Accessories,South America,7,2117.34,14821.38
+SO-101003,2024-10-09,HD Monitor,Displays,Europe,2,16367.06,32734.12
+SO-101004,2023-04-04,Ergonomic Chair,Office Furniture,Europe,4,23917.16,95668.64
+SO-101005,2024-11-03,Mechanical Keyboard,Accessories,Europe,2,865.94,1731.88
+SO-101006,2024-09-12,Desk Lamp,Office Furniture,Asia,4,1788.81,7155.24
+SO-101007,2024-01-03,USB-C Hub,Accessories,Asia,7,1442.4,10096.8
+SO-101008,2024-06-19,Mechanical Keyboard,Accessories,Europe,4,880.93,3523.72
+SO-101009,2024-01-15,Portable Monitor,Displays,North America,1,7211.92,7211.92
+SO-101010,2023-07-16,Ergonomic Chair,Office Furniture,South America,3,23986.57,71959.71
+SO-101011,2024-08-06,Portable Monitor,Displays,North America,7,7037.34,49261.38
+SO-101012,2023-06-29,Mechanical Keyboard,Accessories,North America,5,891.92,4459.6
+SO-101013,2023-08-18,Mechanical Keyboard,Accessories,Asia,5,881.74,4408.7
+SO-101014,2024-01-15,Laptop Stand,Accessories,Europe,4,2110.2,8440.8
+SO-101015,2024-09-03,HD Monitor,Displays,Asia,3,16288.49,48865.47
+SO-101016,2023-10-08,Standing Desk,Office Furniture,South America,5,42012.6,210063.0
+SO-101017,2023-12-27,USB-C Hub,Accessories,North America,6,1445.89,8675.34
+SO-101018,2023-01-31,Mechanical Keyboard,Accessories,Europe,8,892.7,7141.6
+SO-101019,2023-03-26,Standing Desk,Office Furniture,Asia,5,42052.37,210261.85
+SO-101020,2023-02-10,Mechanical Keyboard,Accessories,South America,8,887.73,7101.84
+SO-101021,2023-02-22,Wireless Mouse,Accessories,Asia,7,236.81,1657.67
+SO-101022,2024-09-26,HD Monitor,Displays,Europe,1,16256.26,16256.26
+SO-101023,2024-09-06,HD Monitor,Displays,Asia,4,16403.66,65614.64
+SO-101024,2024-08-22,Portable Monitor,Displays,South America,4,7199.4,28797.6
+SO-101025,2023-02-10,Desk Lamp,Office Furniture,Europe,1,1789.05,1789.05
+SO-101026,2023-02-26,Standing Desk,Office Furniture,South America,2,42262.59,84525.18
+SO-101027,2023-07-24,USB-C Hub,Accessories,South America,7,1445.95,10121.65
+SO-101028,2024-02-17,Standing Desk,Office Furniture,Europe,3,41594.69,124784.07
+SO-101029,2023-09-01,Portable Monitor,Displays,North America,2,7179.98,14359.96
+SO-101030,2023-12-22,Wireless Mouse,Accessories,South America,3,241.04,723.12
+SO-101031,2023-05-07,Standing Desk,Office Furniture,North America,3,42136.45,126409.35
+SO-101032,2024-06-17,Mechanical Keyboard,Accessories,Europe,2,906.72,1813.44
+SO-101033,2023-08-18,4K Monitor,Displays,North America,1,29302.67,29302.67
+SO-101034,2023-02-18,Ergonomic Chair,Office Furniture,Asia,7,23982.37,167876.59
+SO-101035,2024-06-26,USB-C Hub,Accessories,Europe,7,1456.18,10193.26
+SO-101036,2024-10-21,USB-C Hub,Accessories,Asia,4,1449.66,5798.64
+SO-101037,2023-01-11,HD Monitor,Displays,South America,5,16417.4,82087.0
+SO-101038,2023-11-15,Desk Lamp,Office Furniture,South America,8,1772.11,14176.88
+SO-101039,2024-08-26,USB-C Hub,Accessories,South America,7,1442.59,10098.13
+SO-101040,2024-05-30,Portable Monitor,Displays,North America,1,7122.69,7122.69
+SO-101041,2024-09-17,HD Monitor,Displays,Europe,8,16215.11,129720.88
+SO-101042,2023-10-31,Mechanical Keyboard,Accessories,North America,1,882.92,882.92
+SO-101043,2023-09-29,Ergonomic Chair,Office Furniture,South America,1,23748.7,23748.7
+SO-101044,2024-06-01,Desk Lamp,Office Furniture,Asia,4,1810.51,7242.04
+SO-101045,2023-04-23,4K Monitor,Displays,Europe,6,29677.32,178063.92
+SO-101046,2023-06-24,Mechanical Keyboard,Accessories,Asia,1,881.96,881.96
+SO-101047,2024-03-14,Mechanical Keyboard,Accessories,Asia,3,887.68,2663.04
+SO-101048,2024-05-02,HD Monitor,Displays,Europe,3,16193.39,48580.17
+SO-101049,2023-03-29,4K Monitor,Displays,Europe,4,29354.17,117416.68
+SO-101050,2024-01-07,4K Monitor,Displays,North America,8,29617.7,236941.6
+SO-101051,2023-09-24,USB-C Hub,Accessories,Europe,3,1461.96,4385.88
+SO-101052,2024-01-02,4K Monitor,Displays,Europe,2,29289.65,58579.3
+SO-101053,2024-11-30,USB-C Hub,Accessories,South America,1,1465.25,1465.25
+SO-101054,2023-02-25,Portable Monitor,Displays,South America,2,7090.87,14181.74
+SO-101055,2024-12-27,Ergonomic Chair,Office Furniture,South America,2,23700.57,47401.14
+SO-101056,2023-11-25,Portable Monitor,Displays,North America,5,7251.1,36255.5
+SO-101057,2024-07-17,Wireless Mouse,Accessories,South America,4,244.52,978.08
+SO-101058,2023-11-06,Standing Desk,Office Furniture,Europe,4,42207.24,168828.96
+SO-101059,2023-08-16,Wireless Mouse,Accessories,Europe,7,240.4,1682.8
+SO-101060,2024-07-16,Standing Desk,Office Furniture,South America,5,41078.02,205390.1
+SO-101061,2024-05-16,Wireless Mouse,Accessories,South America,2,235.64,471.28
+SO-101062,2023-04-16,4K Monitor,Displays,North America,4,29538.18,118152.72
+SO-101063,2024-05-29,Mechanical Keyboard,Accessories,Europe,3,886.81,2660.43
+SO-101064,2024-07-03,Wireless Mouse,Accessories,Asia,7,237.84,1664.88
+SO-101065,2023-10-11,Portable Monitor,Displays,Asia,3,7204.72,21614.16
+SO-101066,2024-11-06,Ergonomic Chair,Office Furniture,Europe,2,24027.63,48055.26
+SO-101067,2024-04-12,Mechanical Keyboard,Accessories,Asia,6,898.41,5390.46
+SO-101068,2023-09-01,Standing Desk,Office Furniture,South America,4,42057.37,168229.48
+SO-101069,2023-01-08,Laptop Stand,Accessories,North America,1,2125.8,2125.8
+SO-101070,2024-05-07,Laptop Stand,Accessories,Asia,6,2100.17,12601.02
+SO-101071,2023-06-02,USB-C Hub,Accessories,Asia,2,1448.33,2896.66
+SO-101072,2024-07-06,HD Monitor,Displays,South America,7,16675.61,116729.27
+SO-101073,2024-01-19,Mechanical Keyboard,Accessories,Europe,7,881.29,6169.03
+SO-101074,2023-12-07,HD Monitor,Displays,North America,3,16964.38,50893.14
+SO-101075,2023-04-30,USB-C Hub,Accessories,Asia,5,1455.44,7277.2
+SO-101076,2024-06-03,Wireless Mouse,Accessories,Asia,5,241.42,1207.1
+SO-101077,2023-05-02,Laptop Stand,Accessories,Europe,6,2111.03,12666.18
+SO-101078,2023-11-01,Portable Monitor,Displays,South America,1,7335.15,7335.15
+SO-101079,2024-09-02,Ergonomic Chair,Office Furniture,South America,3,24190.2,72570.6
+SO-101080,2024-11-02,Laptop Stand,Accessories,North America,2,2066.29,4132.58
+SO-101081,2024-12-23,Laptop Stand,Accessories,South America,6,2129.47,12776.82
+SO-101082,2024-11-30,Ergonomic Chair,Office Furniture,North America,1,23918.18,23918.18
+SO-101083,2024-02-10,Portable Monitor,Displays,Europe,5,7207.72,36038.6
+SO-101084,2023-05-27,Desk Lamp,Office Furniture,North America,6,1776.97,10661.82
+SO-101085,2024-09-04,Standing Desk,Office Furniture,Europe,8,42221.0,337768.0
+SO-101086,2024-08-08,Desk Lamp,Office Furniture,South America,3,1788.28,5364.84
+SO-101087,2024-04-20,Standing Desk,Office Furniture,Europe,1,42042.07,42042.07
+SO-101088,2023-04-14,HD Monitor,Displays,Asia,6,16453.12,98718.72
+SO-101089,2024-01-03,Laptop Stand,Accessories,North America,1,2140.43,2140.43
+SO-101090,2023-11-24,Laptop Stand,Accessories,Asia,1,2141.63,2141.63
+SO-101091,2024-09-07,USB-C Hub,Accessories,Europe,8,1450.67,11605.36
+SO-101092,2023-10-14,Ergonomic Chair,Office Furniture,Asia,7,24015.35,168107.45
+SO-101093,2023-08-28,Ergonomic Chair,Office Furniture,South America,6,23910.37,143462.22
+SO-101094,2023-02-28,Desk Lamp,Office Furniture,Asia,7,1819.91,12739.37
+SO-101095,2024-09-01,Mechanical Keyboard,Accessories,North America,1,887.07,887.07
+SO-101096,2024-07-05,HD Monitor,Displays,Europe,1,16430.48,16430.48
+SO-101097,2023-01-31,USB-C Hub,Accessories,North America,3,1464.19,4392.57
+SO-101098,2023-11-13,Desk Lamp,Office Furniture,Europe,1,1790.31,1790.31
+SO-101099,2023-12-17,USB-C Hub,Accessories,North America,8,1449.45,11595.6
+SO-101100,2023-12-09,Mechanical Keyboard,Accessories,Asia,1,875.93,875.93
+SO-101101,2024-11-01,4K Monitor,Displays,Europe,5,29707.74,148538.7
+SO-101102,2023-04-20,Desk Lamp,Office Furniture,North America,7,1834.94,12844.58
+SO-101103,2023-08-12,Standing Desk,Office Furniture,North America,6,42302.91,253817.46
+SO-101104,2023-05-13,Wireless Mouse,Accessories,South America,2,244.02,488.04
+SO-101105,2023-06-28,Laptop Stand,Accessories,South America,4,2082.23,8328.92
+SO-101106,2024-10-24,Mechanical Keyboard,Accessories,South America,5,892.1,4460.5
+SO-101107,2024-11-17,Laptop Stand,Accessories,North America,7,2080.19,14561.33
+SO-101108,2023-02-02,4K Monitor,Displays,Europe,4,29432.81,117731.24
+SO-101109,2024-04-06,USB-C Hub,Accessories,South America,3,1461.2,4383.6
+SO-101110,2023-06-19,Wireless Mouse,Accessories,Asia,7,240.74,1685.18
+SO-101111,2023-05-21,4K Monitor,Displays,North America,8,29083.27,232666.16
+SO-101112,2023-08-02,Wireless Mouse,Accessories,North America,4,237.34,949.36
+SO-101113,2023-05-22,USB-C Hub,Accessories,Europe,1,1429.97,1429.97
+SO-101114,2023-12-24,Wireless Mouse,Accessories,South America,5,241.68,1208.4
+SO-101115,2024-12-27,Wireless Mouse,Accessories,North America,8,245.46,1963.68
+SO-101116,2024-03-04,HD Monitor,Displays,South America,8,16724.81,133798.48
+SO-101117,2024-06-11,Desk Lamp,Office Furniture,Asia,4,1765.87,7063.48
+SO-101118,2023-12-27,Ergonomic Chair,Office Furniture,South America,2,24341.06,48682.12
+SO-101119,2023-01-11,Wireless Mouse,Accessories,South America,5,242.75,1213.75
+SO-101120,2023-03-03,Wireless Mouse,Accessories,Europe,7,236.78,1657.46
+SO-101121,2023-07-16,Laptop Stand,Accessories,South America,8,2093.63,16749.04
+SO-101122,2023-06-27,Portable Monitor,Displays,North America,1,7278.88,7278.88
+SO-101123,2024-09-05,Ergonomic Chair,Office Furniture,Europe,3,24132.1,72396.3
+SO-101124,2024-09-07,Desk Lamp,Office Furniture,North America,4,1776.44,7105.76
+SO-101125,2024-09-15,Laptop Stand,Accessories,North America,1,2112.83,2112.83
+SO-101126,2024-04-10,Mechanical Keyboard,Accessories,North America,8,870.98,6967.84
+SO-101127,2024-02-11,Wireless Mouse,Accessories,North America,1,239.96,239.96
+SO-101128,2024-04-18,Mechanical Keyboard,Accessories,North America,6,900.13,5400.78
+SO-101129,2023-10-24,Wireless Mouse,Accessories,Europe,8,240.54,1924.32
+SO-101130,2024-05-04,Desk Lamp,Office Furniture,North America,6,1791.02,10746.12
+SO-101131,2024-08-02,USB-C Hub,Accessories,North America,7,1462.9,10240.3
+SO-101132,2024-07-10,Desk Lamp,Office Furniture,South America,3,1817.55,5452.65
+SO-101133,2024-03-24,4K Monitor,Displays,North America,7,29886.46,209205.22
+SO-101134,2023-02-12,4K Monitor,Displays,North America,4,29757.93,119031.72
+SO-101135,2024-06-13,HD Monitor,Displays,North America,1,16678.43,16678.43
+SO-101136,2023-09-25,Desk Lamp,Office Furniture,North America,3,1813.19,5439.57
+SO-101137,2024-06-26,Wireless Mouse,Accessories,Asia,3,241.14,723.42
+SO-101138,2024-01-29,Wireless Mouse,Accessories,South America,5,240.72,1203.6
+SO-101139,2024-10-05,HD Monitor,Displays,Asia,3,16460.85,49382.55
+SO-101140,2023-09-05,Laptop Stand,Accessories,Asia,4,2074.54,8298.16
+SO-101141,2024-11-10,4K Monitor,Displays,North America,4,29218.18,116872.72
+SO-101142,2024-09-08,Ergonomic Chair,Office Furniture,South America,3,23932.32,71796.96
+SO-101143,2023-08-30,4K Monitor,Displays,North America,6,29571.23,177427.38
+SO-101144,2023-12-19,USB-C Hub,Accessories,Asia,3,1470.89,4412.67
+SO-101145,2024-01-23,Laptop Stand,Accessories,Europe,7,2099.12,14693.84
+SO-101146,2024-07-15,Ergonomic Chair,Office Furniture,South America,3,24240.83,72722.49
+SO-101147,2024-05-18,USB-C Hub,Accessories,Europe,7,1465.65,10259.55
+SO-101148,2024-09-13,4K Monitor,Displays,Asia,3,29431.72,88295.16
+SO-101149,2023-09-28,4K Monitor,Displays,Europe,1,29675.43,29675.43
+SO-101150,2024-01-04,Ergonomic Chair,Office Furniture,Asia,2,23941.55,47883.1
+SO-101151,2023-11-11,Ergonomic Chair,Office Furniture,South America,7,24317.31,170221.17
+SO-101152,2024-10-25,HD Monitor,Displays,Asia,7,16604.91,116234.37
+SO-101153,2023-08-11,Laptop Stand,Accessories,Europe,2,2075.0,4150.0
+SO-101154,2024-03-04,Laptop Stand,Accessories,Europe,5,2103.39,10516.95
+SO-101155,2023-03-29,HD Monitor,Displays,Asia,5,16771.94,83859.7
+SO-101156,2024-09-12,USB-C Hub,Accessories,Europe,2,1447.37,2894.74
+SO-101157,2023-10-08,Portable Monitor,Displays,North America,4,7232.24,28928.96
+SO-101158,2023-09-06,USB-C Hub,Accessories,Europe,6,1457.92,8747.52
+SO-101159,2024-03-01,Portable Monitor,Displays,North America,8,7125.36,57002.88
+SO-101160,2023-12-31,Ergonomic Chair,Office Furniture,North America,7,24122.57,168857.99
+SO-101161,2024-09-11,Standing Desk,Office Furniture,Europe,1,41414.59,41414.59
+SO-101162,2024-01-23,Mechanical Keyboard,Accessories,South America,2,884.43,1768.86
+SO-101163,2024-01-13,Ergonomic Chair,Office Furniture,South America,4,24258.17,97032.68
+SO-101164,2023-03-18,Wireless Mouse,Accessories,Europe,2,241.36,482.72
+SO-101165,2023-01-17,Laptop Stand,Accessories,Europe,5,2093.61,10468.05
+SO-101166,2023-10-18,Mechanical Keyboard,Accessories,North America,1,893.97,893.97
+SO-101167,2024-12-29,Mechanical Keyboard,Accessories,South America,1,889.47,889.47
+SO-101168,2024-10-31,Mechanical Keyboard,Accessories,North America,1,890.11,890.11
+SO-101169,2024-04-04,Wireless Mouse,Accessories,South America,3,242.08,726.24
+SO-101170,2024-04-05,Desk Lamp,Office Furniture,South America,7,1786.91,12508.37
+SO-101171,2023-10-13,Wireless Mouse,Accessories,Asia,2,240.6,481.2
+SO-101172,2023-05-10,Laptop Stand,Accessories,Europe,8,2093.44,16747.52
+SO-101173,2023-01-07,Portable Monitor,Displays,South America,3,7085.84,21257.52
+SO-101174,2023-09-05,Standing Desk,Office Furniture,Asia,1,41613.41,41613.41
+SO-101175,2023-08-20,Desk Lamp,Office Furniture,Asia,3,1828.23,5484.69
+SO-101176,2023-05-20,Mechanical Keyboard,Accessories,South America,6,893.42,5360.52
+SO-101177,2023-07-09,Standing Desk,Office Furniture,South America,1,41444.09,41444.09
+SO-101178,2023-01-19,Portable Monitor,Displays,North America,1,7089.09,7089.09
+SO-101179,2024-03-19,Mechanical Keyboard,Accessories,South America,7,889.0,6223.0
+SO-101180,2024-11-08,HD Monitor,Displays,South America,5,16757.6,83788.0
+SO-101181,2024-05-19,Standing Desk,Office Furniture,North America,3,41921.56,125764.68
+SO-101182,2023-11-24,Laptop Stand,Accessories,Europe,7,2127.45,14892.15
+SO-101183,2023-11-03,Mechanical Keyboard,Accessories,South America,7,893.13,6251.91
+SO-101184,2023-08-13,Desk Lamp,Office Furniture,North America,3,1808.48,5425.44
+SO-101185,2023-04-14,Standing Desk,Office Furniture,Europe,5,41439.0,207195.0
+SO-101186,2024-03-12,Standing Desk,Office Furniture,Asia,1,42393.76,42393.76
+SO-101187,2024-02-18,Standing Desk,Office Furniture,Asia,3,41859.33,125577.99
+SO-101188,2023-01-06,Desk Lamp,Office Furniture,South America,5,1815.54,9077.7
+SO-101189,2023-10-31,HD Monitor,Displays,North America,2,16365.66,32731.32
+SO-101190,2023-07-22,Mechanical Keyboard,Accessories,Europe,8,891.58,7132.64
+SO-101191,2023-05-05,Portable Monitor,Displays,South America,8,7225.34,57802.72
+SO-101192,2024-05-28,USB-C Hub,Accessories,Asia,3,1447.77,4343.31
+SO-101193,2024-01-19,HD Monitor,Displays,North America,4,16566.75,66267.0
+SO-101194,2024-04-07,Portable Monitor,Displays,Europe,2,7180.82,14361.64
+SO-101195,2024-06-04,Standing Desk,Office Furniture,Europe,5,41727.39,208636.95
+SO-101196,2024-12-17,USB-C Hub,Accessories,Asia,1,1473.28,1473.28
+SO-101197,2024-08-09,USB-C Hub,Accessories,Europe,4,1465.21,5860.84
+SO-101198,2024-03-28,Ergonomic Chair,Office Furniture,Asia,5,23817.39,119086.95
+SO-101199,2024-10-03,Wireless Mouse,Accessories,Europe,5,241.87,1209.35
+SO-101200,2023-12-15,4K Monitor,Displays,Asia,5,29280.91,146404.55
